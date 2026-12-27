@@ -1,6 +1,7 @@
-# 업데이트: 2026-12-27 16:45 KST
+# 업데이트: 2026-12-28 04:16 KST
+# Status: published preprint — GitHub Release v1.0.0 (id 499909830) · Zenodo record 25695859 (v1.0.0; resource type Preprint) · Version DOI 10.5281/zenodo.25695859 · Concept DOI 10.5281/zenodo.25695858
 cff-version: 1.2.0
-message: "If you use this manuscript, dataset or code, please cite this record (v1.0.0; local build pending release / DOI pending) and the prior work it builds on (Claude Conjecture #145, Version 3, 2026-12-17; Barkan et al. 2012 PLoS Genet 10.1371/journal.pgen.1002910; Yin et al. 2013 Nature 10.1038/nature12733)."
+message: "If you use this manuscript, dataset or code, please cite this record (v1.0.0; published preprint; Version DOI 10.5281/zenodo.25695859; Concept DOI 10.5281/zenodo.25695858; Zenodo record https://zenodo.org/records/25695859; GitHub Release v1.0.0) and the prior work it builds on (Claude Conjecture #145, Version 3, 2026-12-17; Barkan et al. 2012 PLoS Genet 10.1371/journal.pgen.1002910; Yin et al. 2013 Nature 10.1038/nature12733)."
 type: software
 title: "An independent computational audit of Claude Conjecture #145: a PPR-like × class III cyclase fusion protein — template-free 2W01 Cya2 fold similarity, PPR code pairs, and a two-job (10-model) AlphaFold 3 self-control with an 11-nt RNA"
 abstract: >-
@@ -29,7 +30,9 @@ abstract: >-
   (D28/D74 coordinate both Mg, 1.50-2.50 A) in all 10 models. AF3 alone does not establish PPR-code
   specificity; in vitro RNA binding and cyclase activity are untested; five models per job share one
   seed; sub-2 A RNA-protein atom contacts occur although AF3 reports has_clash = 0.0. No priority
-  claim; not peer reviewed; no wet-lab data. Local build pending release / DOI pending.
+  claim; not peer reviewed; no wet-lab data. Published preprint (v1.0.0; Version DOI
+  10.5281/zenodo.25695859; Concept DOI 10.5281/zenodo.25695858; Zenodo record 25695859; GitHub
+  Release v1.0.0).
 authors:
   - name: "Gilboda (@gilboda1), Ph.D."
     alias: gilboda1
@@ -50,8 +53,26 @@ keywords:
   - tm-align
   - template circularity
   - structural audit
-# Status: local build pending release / DOI pending (no GitHub release, no Zenodo record)
-url: "local package: publish/ppr145-cyclase-audit/"
+# v1.0.0 (this version) — Version DOI: 10.5281/zenodo.25695859 — Concept DOI (all versions): 10.5281/zenodo.25695858 — Zenodo record (v1.0.0): https://zenodo.org/records/25695859 — GitHub: https://github.com/jacobach5025-blip/ppr145-cyclase-audit — Release v1.0.0 (id 499909830): https://github.com/jacobach5025-blip/ppr145-cyclase-audit/releases/tag/v1.0.0 — 업데이트: 2026-12-28 04:16 KST
+doi: "10.5281/zenodo.25695859"
+url: "https://github.com/jacobach5025-blip/ppr145-cyclase-audit"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25695859"
+    description: "Version DOI of v1.0.0 (this version; Zenodo record 25695859, resource type Preprint)"
+  - type: doi
+    value: "10.5281/zenodo.25695858"
+    description: "Concept DOI (all versions; resolves to the latest version, v1.0.0)"
+  - type: url
+    value: "https://zenodo.org/records/25695859"
+    description: "Zenodo record (v1.0.0; Preprint)"
+  - type: url
+    value: "https://github.com/jacobach5025-blip/ppr145-cyclase-audit/releases/tag/v1.0.0"
+    description: "GitHub Release v1.0.0 (id 499909830)"
+  - type: url
+    value: "https://github.com/jacobach5025-blip/ppr145-cyclase-audit"
+    description: "GitHub repository"
+# Related record: Claude Conjecture #145 https://conjectures.claude.com/genome-gazing/145
 references:
   - type: article
     title: "Claude Conjectures — Conjecture #145: Pentatricopeptide-like repeats may couple RNA recognition to cyclic nucleotide signaling in some bacteria and archaea (Version 3, 2026-12-17)"
@@ -87,3 +108,5 @@ references:
     start: 3728
     end: 3738
     year: 2019
+
+# 업데이트: 2026-12-28 04:16 KST · v1.0.0 published (Version DOI 10.5281/zenodo.25695859; Concept DOI 10.5281/zenodo.25695858) · Gilboda (@gilboda1), Ph.D. · ORCID 0009-0007-7658-6561

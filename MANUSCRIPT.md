@@ -1,7 +1,8 @@
 # Independent computational audit of Claude Conjecture #145 — a PPR-like × class III cyclase fusion protein: template-free 2W01 Cya2 fold similarity, PPR code pairs, and a two-job (10-model) AlphaFold 3 self-control with an 11-nt RNA
 
-**업데이트: 2026-12-27 16:45 KST** · **Version 1.0.0** · **Resource type: Preprint (computational; not peer reviewed; no wet-lab data)** · **Status: local build pending release / DOI pending**
+**업데이트: 2026-12-28 04:16 KST** · **Version 1.0.0 — published (Release v1.0.0 · Zenodo record 25695859)** · **Resource type: Preprint (computational; not peer reviewed; no wet-lab data)**
 **Author:** Gilboda (@gilboda1), Ph.D. · ORCID [0009-0007-7658-6561](https://orcid.org/0009-0007-7658-6561)
+**DOI:** [10.5281/zenodo.25695859](https://doi.org/10.5281/zenodo.25695859) (v1.0.0 Version DOI; Concept DOI [10.5281/zenodo.25695858](https://doi.org/10.5281/zenodo.25695858); Zenodo record <https://zenodo.org/records/25695859>)
 **Licence:** code MIT (`LICENSE`) · text, tables, figures CC BY 4.0 (`LICENSE-DATA`) · AlphaFold Server output under the AlphaFold Server Output Terms of Use (`terms_of_use.md`)
 **Companion files:** `README.md` · `MANUSCRIPT_KO.pdf` (Korean typeset version) · `results/` · `figures/` · `scripts/` · `inputs/`
 
@@ -30,8 +31,9 @@
 | Title | An independent computational audit of Claude Conjecture #145 — a PPR-like × class III cyclase fusion protein: template-free 2W01 Cya2 fold similarity, PPR code pairs, and a two-job (10-model) AlphaFold 3 self-control with an 11-nt RNA |
 | Author | Gilboda (@gilboda1), Ph.D. · ORCID 0009-0007-7658-6561 |
 | Version · resource type | v1.0.0 · **Preprint** (computational; not peer reviewed; no wet-lab data) |
-| Status | local preprint package (`publish/ppr145-cyclase-audit/`, local git single commit) — **local build pending release / DOI pending** |
-| **업데이트** | **업데이트: 2026-12-27 16:45 KST** |
+| DOI | [10.5281/zenodo.25695859](https://doi.org/10.5281/zenodo.25695859) (v1.0.0 Version DOI) · [10.5281/zenodo.25695858](https://doi.org/10.5281/zenodo.25695858) (Concept DOI) |
+| Status | Public preprint — GitHub [jacobach5025-blip/ppr145-cyclase-audit](https://github.com/jacobach5025-blip/ppr145-cyclase-audit), Release `v1.0.0` (id 499909830); Zenodo record [25695859](https://zenodo.org/records/25695859) (v1.0.0; Preprint) |
+| **업데이트** | **업데이트: 2026-12-28 04:16 KST** |
 | Data date | 2026-12-27 (KST): public API snapshots (UniProt/UniParc, InterPro, Pfam HMM 2026-10, AlphaFold DB v6, RCSB PDB, NCBI) + AF3 2 jobs (10 models) |
 | AF3 inputs | 2 submitted jobs: A0A7G9Z1B8(752 aa)+RNA `UCUUAAAAAUC`+ATP+2 Mg²⁺ (seed 145002) · A0A7G9Z1B8+RNA `AAUAUCUAACU`+ATP+2 Mg²⁺ (seed 145003) — 5 models each, `useStructureTemplate: true`; monomer input prepared but not submitted |
 | Chain map (verified) | A = protein (752 aa) · B = ATP (31 heavy atoms = 31 tokens) · C = Mg1 · D = Mg2 · E = RNA (11 nt = 11 tokens) — from the output mmCIF `label_asym_id` and full-data token counts |
@@ -42,8 +44,9 @@
 
 | Version | Date · update | Changes |
 | --- | --- | --- |
-| **v1.0.0** | 2026-12-27 · **업데이트: 2026-12-27 16:45 KST** | First build of the #145 package (local only; `publish/ppr145-cyclase-audit/`, local git single commit; local build pending release / DOI pending). Phase 1 re-verification (2W01 TM 0.759/0.776, templates PPR-only, PF00211 silent, PPR code 22/22·22/22·8/8·6/6·15/18, UniProt 3/5 DELETED, Cryosericum locus); AF3 two-job, 10-model recomputation from raw output with **chain identity re-verified from the output mmCIF (A protein, B ATP, C Mg1, D Mg2, E RNA)** — the earlier parsing pass that followed the input-JSON order had mis-assigned chain B to RNA; the “shuffle reverses the RNA pair ipTM” statement was removed and the corrected result (designed RNA interface better in 5/5 models, narrow margin; shuffle also docks the same face; register k = +1; sparse code H-bonds) is reported. Figures 1–4 (300 dpi PNG + PDF), 10-model table (Appendix A), verdict table (Appendix B), glossary (Appendix C), `MANUSCRIPT.md`, `MANUSCRIPT_KO.pdf`, `README.md`, `CITATION.cff`, `NOTICE.md`, `LICENSE`, `LICENSE-DATA`, `terms_of_use.md`. |
-| — | **2026-12-27 16:45 KST** | Document update stamp — cover, document information table, every page header/footer, and this version history carry the same `업데이트` timestamp. |
+| **v1.0.0** | 2026-12-27 · **업데이트: 2026-12-28 04:16 KST** | First build of the #145 package (single commit; subsequently published as GitHub Release v1.0.0 (id 499909830, tag on `223a49b`) and Zenodo record 25695859 — v1.0.0 Version DOI 10.5281/zenodo.25695859; Concept DOI 10.5281/zenodo.25695858). Phase 1 re-verification (2W01 TM 0.759/0.776, templates PPR-only, PF00211 silent, PPR code 22/22·22/22·8/8·6/6·15/18, UniProt 3/5 DELETED, Cryosericum locus); AF3 two-job, 10-model recomputation from raw output with **chain identity re-verified from the output mmCIF (A protein, B ATP, C Mg1, D Mg2, E RNA)** — the earlier parsing pass that followed the input-JSON order had mis-assigned chain B to RNA; the “shuffle reverses the RNA pair ipTM” statement was removed and the corrected result (designed RNA interface better in 5/5 models, narrow margin; shuffle also docks the same face; register k = +1; sparse code H-bonds) is reported. Figures 1–4 (300 dpi PNG + PDF), 10-model table (Appendix A), verdict table (Appendix B), glossary (Appendix C), `MANUSCRIPT.md`, `MANUSCRIPT_KO.pdf`, `README.md`, `CITATION.cff`, `NOTICE.md`, `LICENSE`, `LICENSE-DATA`, `terms_of_use.md`. |
+| — | **2026-12-27 16:45 KST** | Document update stamp of the v1.0.0 build — cover, document information table, every page header/footer, and this version history carry the same `업데이트` timestamp. |
+| — | **2026-12-28 04:16 KST** | Metadata update (DOI recorded): v1.0.0 published as GitHub Release (id 499909830) and Zenodo record 25695859 (Version DOI 10.5281/zenodo.25695859; Concept DOI 10.5281/zenodo.25695858) in README, CITATION.cff, NOTICE, MANUSCRIPT, LICENSE and LICENSE-DATA — metadata only; scientific text, numbers, scripts, figures and PDF unchanged. |
 
 ---
 
@@ -225,7 +228,7 @@ In all 10 models the ATP and both Mg ions form one site on the N-terminal cyclas
 
 ## 6. Data and code availability
 
-- **Package:** `publish/ppr145-cyclase-audit/` — `MANUSCRIPT.md`, `MANUSCRIPT_KO.pdf`, `README.md`, `CITATION.cff`, `NOTICE.md`, `LICENSE` (MIT), `LICENSE-DATA` (CC BY 4.0), `terms_of_use.md`, `inputs/`, `results/`, `scripts/`, `figures/`. Local git repository with one commit; no external release (DOI pending).
+- **Package:** `publish/ppr145-cyclase-audit/` — `MANUSCRIPT.md`, `MANUSCRIPT_KO.pdf`, `README.md`, `CITATION.cff`, `NOTICE.md`, `LICENSE` (MIT), `LICENSE-DATA` (CC BY 4.0), `terms_of_use.md`, `inputs/`, `results/`, `scripts/`, `figures/`. Public preprint: GitHub [jacobach5025-blip/ppr145-cyclase-audit](https://github.com/jacobach5025-blip/ppr145-cyclase-audit), Release v1.0.0 (id 499909830); Zenodo v1.0.0 Version DOI [10.5281/zenodo.25695859](https://doi.org/10.5281/zenodo.25695859) (Concept DOI [10.5281/zenodo.25695858](https://doi.org/10.5281/zenodo.25695858); record [25695859](https://zenodo.org/records/25695859)).
 - **Inputs (`inputs/`):** AF3 job-request JSONs (`af3_145_A0A7G9Z1B8_RNA11pred_ATP_MG.json`, `..._RNA11shuf_ATP_MG.json`, and the unused `..._monomer.json`), `PPR_CYCLASE_145_sequences_verified.fasta`, `PPR_CYCLASE_145_sequence_metadata.json`, `README_inputs.md`.
 - **Results (`results/`):** `af3_10model_table.csv` / `.json` (10 rows + per-nucleotide contacts + register scan), `af3_summary.json` (ranges and comparison), `verified_numbers.json` (chain-map evidence, ranges, SHA-256), `phase1_headline.json`, `verify_summary.json`, `ppr_code_context.json`, `ppr_code_pairs.json`.
 - **Figures (`figures/`):** fig1–fig4 as 300 dpi PNG and PDF.
@@ -313,4 +316,4 @@ Register scan (mean minimum distance Å; code match):
 
 ---
 
-*Final update: 2026-12-27 16:45 KST. All numbers are limited to the public-data snapshots of 2026-12-27 (KST) and the two AF3 jobs (defined RNA 5′-UCUUAAAAAUC-3′, seed 145002; shuffle 5′-AAUAUCUAACU-3′, seed 145003; each 5 models). This is a computational preprint (local package; not submitted; DOI pending), not a wet-lab or clinical statement.*
+*Final update: 2026-12-28 04:16 KST. All numbers are limited to the public-data snapshots of 2026-12-27 (KST) and the two AF3 jobs (defined RNA 5′-UCUUAAAAAUC-3′, seed 145002; shuffle 5′-AAUAUCUAACU-3′, seed 145003; each 5 models). This is a computational preprint (v1.0.0 published preprint; Version DOI 10.5281/zenodo.25695859; Concept DOI 10.5281/zenodo.25695858), not a wet-lab or clinical statement.*

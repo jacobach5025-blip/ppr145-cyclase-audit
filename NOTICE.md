@@ -1,12 +1,12 @@
 # NOTICE — attribution, AF3 terms, prior-work respect and licence scope
 
-**Version 1.0.0 · 업데이트: 2026-12-27 16:45 KST**
+**Version 1.0.0 · 업데이트: 2026-12-28 04:16 KST**
 
-> **Status note.** This is a **local preprint package** (`publish/ppr145-cyclase-audit/`; local git, single commit; **local build pending release / DOI pending**; no GitHub push, release, browser, mail or external submission). **Two** AlphaFold Server jobs were executed by the author (each 5 models, 10 models in total): (i) `AF3_145_A0A7G9Z1B8_RNA11_predATP2MG` — A0A7G9Z1B8 (752 aa) + design RNA `5'-UCUUAAAAAUC-3'` + ATP + 2 Mg²⁺, seed **145002**; (ii) `AF3_145_A0A7G9Z1B8_RNA11_shufATP2MG` — A0A7G9Z1B8 (752 aa) + composition-matched shuffle RNA `5'-AAUAUCUAACU-3'` + ATP + 2 Mg²⁺, seed **145003**. The Phase-1 monomer input (`af3_145_A0A7G9Z1B8_monomer.json`) was prepared but **not submitted**.
+> **Status note.** This is a **public preprint package** — GitHub [jacobach5025-blip/ppr145-cyclase-audit](https://github.com/jacobach5025-blip/ppr145-cyclase-audit) (Release [`v1.0.0`](https://github.com/jacobach5025-blip/ppr145-cyclase-audit/releases/tag/v1.0.0), id 499909830; single commit `223a49b`) · Zenodo record [25695859](https://zenodo.org/records/25695859) (v1.0.0 Version DOI [10.5281/zenodo.25695859](https://doi.org/10.5281/zenodo.25695859); Concept DOI [10.5281/zenodo.25695858](https://doi.org/10.5281/zenodo.25695858); resource type Preprint). **Two** AlphaFold Server jobs were executed by the author (each 5 models, 10 models in total): (i) `AF3_145_A0A7G9Z1B8_RNA11_predATP2MG` — A0A7G9Z1B8 (752 aa) + design RNA `5'-UCUUAAAAAUC-3'` + ATP + 2 Mg²⁺, seed **145002**; (ii) `AF3_145_A0A7G9Z1B8_RNA11_shufATP2MG` — A0A7G9Z1B8 (752 aa) + composition-matched shuffle RNA `5'-AAUAUCUAACU-3'` + ATP + 2 Mg²⁺, seed **145003**. The Phase-1 monomer input (`af3_145_A0A7G9Z1B8_monomer.json`) was prepared but **not submitted**.
 
 ## 1. Scope
 
-This package is the record of a computational preprint prepared on 2026-12-27 (KST) that independently audits Claude Conjecture #145 (PPR-like repeats × class III cyclase fusion). It contains no new wet-lab data and has not been peer reviewed. **Author:** Gilboda (@gilboda1), Ph.D. · **ORCID:** [0009-0007-7658-6561](https://orcid.org/0009-0007-7658-6561). **Status:** local preprint package (local build pending release / DOI pending).
+This package is the record of a computational preprint prepared on 2026-12-27 (KST) that independently audits Claude Conjecture #145 (PPR-like repeats × class III cyclase fusion). It contains no new wet-lab data and has not been peer reviewed. **Author:** Gilboda (@gilboda1), Ph.D. · **ORCID:** [0009-0007-7658-6561](https://orcid.org/0009-0007-7658-6561). **Status:** public preprint — GitHub Release v1.0.0 (id 499909830) · Zenodo record 25695859 (Version DOI [10.5281/zenodo.25695859](https://doi.org/10.5281/zenodo.25695859); Concept DOI [10.5281/zenodo.25695858](https://doi.org/10.5281/zenodo.25695858)).
 
 ## 2. AI collaboration notice
 
@@ -49,3 +49,7 @@ Prior-work files were read for comparison only; their content remains under thei
 - **Code** (`scripts/`): MIT Licence — `LICENSE`.
 - **Manuscript, derived results, figures and AF3 input JSONs** (`MANUSCRIPT.md`, `MANUSCRIPT_KO.pdf`, `results/`, `figures/`, `inputs/`): Creative Commons Attribution 4.0 International — `LICENSE-DATA`, except that AlphaFold Server output (and derivatives thereof) remains subject to the AlphaFold Server Output Terms of Use (§4).
 - **Source data** remain subject to their providers' terms. No individual-level human data are redistributed.
+
+---
+
+**업데이트: 2026-12-28 04:16 KST** · v1.0.0 · published preprint · Version DOI 10.5281/zenodo.25695859 (Concept DOI 10.5281/zenodo.25695858) · Gilboda (@gilboda1), Ph.D. · ORCID 0009-0007-7658-6561

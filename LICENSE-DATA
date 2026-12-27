@@ -4,8 +4,8 @@ This licence applies to the manuscript (MANUSCRIPT.md, MANUSCRIPT_KO.pdf), the
 derived results (results/), the figures (figures/) and the AF3 input JSON files
 (inputs/) to the extent they are authored works of the author.
 
-Copyright (c) 2026 Gilboda (@gilboda1). Version 1.0.0, 2026-12-27.
-업데이트: 2026-12-27 16:45 KST
+Copyright (c) 2026 Gilboda (@gilboda1). Version 1.0.0 (published), 2026-12-27.
+업데이트: 2026-12-28 04:16 KST
 
 You are free to:
   • Share — copy and redistribute the material in any medium or format
@@ -36,3 +36,12 @@ redistributed in this package.
 Public database records cited (UniProt/UniParc, InterPro, Pfam, AlphaFold DB,
 RCSB PDB, NCBI RefSeq/GenBank) remain subject to their providers' terms and
 are not relicensed here.
+
+Suggested attribution:
+  Gilboda (@gilboda1), Ph.D. "Independent computational audit of Claude Conjecture #145 — a PPR-like
+  × class III cyclase fusion protein: template-free 2W01 Cya2 fold similarity, PPR code pairs, and a
+  two-job (10-model) AlphaFold 3 self-control with an 11-nt RNA."
+  Version 1.0.0 (published), 2026-12-27 (업데이트: 2026-12-28 04:16 KST).
+  GitHub Release v1.0.0 (https://github.com/jacobach5025-blip/ppr145-cyclase-audit/releases/tag/v1.0.0);
+  Zenodo v1.0.0 Version DOI 10.5281/zenodo.25695859 (Concept DOI 10.5281/zenodo.25695858; Zenodo record
+  https://zenodo.org/records/25695859); ORCID 0009-0007-7658-6561.

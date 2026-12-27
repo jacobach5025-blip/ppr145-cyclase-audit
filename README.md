@@ -1,7 +1,12 @@
-# #145 PPR-like × class III cyclase fusion — independent computational preprint package: template-free 2W01 Cya2 fold similarity, PPR code pairs, and a two-job (10-model) AlphaFold 3 self-control with an 11-nt RNA (local build pending release / DOI pending)
+# #145 PPR-like × class III cyclase fusion — independent computational preprint package: template-free 2W01 Cya2 fold similarity, PPR code pairs, and a two-job (10-model) AlphaFold 3 self-control with an 11-nt RNA (v1.0.0 public preprint; Zenodo Version DOI 10.5281/zenodo.25695859; Concept DOI 10.5281/zenodo.25695858)
 
-**업데이트: 2026-12-27 16:45 KST** · **Version 1.0.0** · **Resource type: Preprint (computational; not peer reviewed; no wet-lab data)** · **Status: local build pending release / DOI pending**
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25695859-brightgreen.svg)](https://doi.org/10.5281/zenodo.25695859)
+[![Concept DOI](https://img.shields.io/badge/Concept%20DOI-10.5281%2Fzenodo.25695858-blue.svg)](https://doi.org/10.5281/zenodo.25695858)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0007--7658--6561-A6CE39.svg)](https://orcid.org/0009-0007-7658-6561)
+
+**업데이트: 2026-12-28 04:16 KST** · **Version 1.0.0** · **Resource type: Preprint (computational; not peer reviewed; no wet-lab data)** · **v1.0.0 Version DOI: [10.5281/zenodo.25695859](https://doi.org/10.5281/zenodo.25695859)** · **Concept DOI: [10.5281/zenodo.25695858](https://doi.org/10.5281/zenodo.25695858)** (all versions)
 **Author:** Gilboda (@gilboda1), Ph.D. · ORCID [0009-0007-7658-6561](https://orcid.org/0009-0007-7658-6561)
+**Status:** public preprint — GitHub [jacobach5025-blip/ppr145-cyclase-audit](https://github.com/jacobach5025-blip/ppr145-cyclase-audit) · Release [`v1.0.0`](https://github.com/jacobach5025-blip/ppr145-cyclase-audit/releases/tag/v1.0.0) (id 499909830) · Zenodo record [25695859](https://zenodo.org/records/25695859) (v1.0.0, Preprint)
 **Licence:** code MIT (`LICENSE`) · text, tables, figures CC BY 4.0 (`LICENSE-DATA`) · AF3-derived data under the AlphaFold Server Output Terms of Use (`terms_of_use.md`)
 **English manuscript:** [`MANUSCRIPT.md`](MANUSCRIPT.md) · **Korean PDF:** [`MANUSCRIPT_KO.pdf`](MANUSCRIPT_KO.pdf) · **Audit notice:** [`NOTICE.md`](NOTICE.md)
 
@@ -82,7 +87,7 @@ An independent computational audit of **Claude Conjecture #145** (*Pentatricopep
 | `MANUSCRIPT.md` | Full English manuscript (abstract, methods, results, discussion, limitations, references, Appendix A per-model table, Appendix B verdict table, Appendix C glossary) |
 | `MANUSCRIPT_KO.pdf` | Korean manuscript PDF (ReportLab, Noto Sans/Serif KR; cover, document information table, version history, header/footer with `업데이트` stamp, all four figures and tables; 15 pages) |
 | `README.md` | This file |
-| `CITATION.cff` | Citation metadata (author: Gilboda (@gilboda1), Ph.D.; ORCID 0009-0007-7658-6561; v1.0.0; DOI pending) |
+| `CITATION.cff` | Citation metadata (author: Gilboda (@gilboda1), Ph.D.; ORCID 0009-0007-7658-6561; v1.0.0; Version DOI 10.5281/zenodo.25695859; Concept DOI 10.5281/zenodo.25695858) |
 | `NOTICE.md` | Attribution, AI-collaboration notice, prior-work respect, AF3 terms, what the package does NOT claim |
 | `LICENSE`, `LICENSE-DATA` | MIT (code) · CC BY 4.0 (text, tables, figures) |
 | `terms_of_use.md` | AlphaFold Server Output Terms of Use (verbatim copy) |
@@ -127,3 +132,7 @@ Requirements: Python 3.12, `numpy>=1.24`, `pandas>=2.0`, `matplotlib>=3.7`, `rep
 ## 5. Limitations in one paragraph
 
 (1) **In vitro RNA binding and cyclase activity are untested** — AF3 is a static structural-compatibility prediction. (2) Five models per job **share one seed** (145002, 145003) — not independent biological replicates; "5/5" counts are descriptive. (3) Only **one 11-nt U/A-rich ssRNA and one shuffle** were run; both jobs used `useStructureTemplate: true` with PPR-only templates (5ORM, 5ORQ, 5I9F; protein residues 286–532) and no RNA template. (4) Code positions come from an **HMM-to-structure calibration** (PF13041 state7/state37 → 4M59 contacts; 30→27-residue offset), ±1–2 residues uncertain, but the k = +1 vs k = 0 gap is larger than that. (5) AF3 `has_clash = 0.0` **conflicts with sub-2 Å RNA–protein atom contacts** in 9 of 10 models; no independent clash rescoring was done. (6) Phase 1 could not reproduce the metagenomic statistics (data not public) — **[미확인]**; three deleted UniProt entries are not queryable at InterPro (API 204). (7) The prior-audit search covers only the enumerated public indexes; X was not searched; not a priority claim. (8) The Phase-1 monomer AF3 input was not submitted.
+
+---
+
+**Suggested citation:** Gilboda (@gilboda1), Ph.D. *Independent computational audit of Claude Conjecture #145 — a PPR-like × class III cyclase fusion protein: template-free 2W01 Cya2 fold similarity, PPR code pairs, and a two-job (10-model) AlphaFold 3 self-control with an 11-nt RNA.* Version 1.0.0, 2026-12-27 (업데이트: 2026-12-28 04:16 KST). Zenodo v1.0.0 Version DOI [10.5281/zenodo.25695859](https://doi.org/10.5281/zenodo.25695859) (Concept DOI [10.5281/zenodo.25695858](https://doi.org/10.5281/zenodo.25695858); record <https://zenodo.org/records/25695859>); GitHub Release v1.0.0 (<https://github.com/jacobach5025-blip/ppr145-cyclase-audit/releases/tag/v1.0.0>); ORCID 0009-0007-7658-6561.
