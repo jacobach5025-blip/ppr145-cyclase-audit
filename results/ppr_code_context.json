@@ -1,0 +1,540 @@
+{
+ "ppr_code": {
+  "UPI001F2585DF": {
+   "n_repeats": 11,
+   "pairs": [
+    {
+     "repeat_index": 1,
+     "pos6_resnum": 270,
+     "pos6": "N",
+     "pos1p_resnum": 297,
+     "pos1p": "N",
+     "pair": "NN",
+     "code": "C/U"
+    },
+    {
+     "repeat_index": 2,
+     "pos6_resnum": 302,
+     "pos6": "S",
+     "pos1p_resnum": 329,
+     "pos1p": "D",
+     "pair": "SD",
+     "code": "G"
+    },
+    {
+     "repeat_index": 3,
+     "pos6_resnum": 334,
+     "pos6": "N",
+     "pos1p_resnum": 361,
+     "pos1p": "D",
+     "pair": "ND",
+     "code": "U"
+    },
+    {
+     "repeat_index": 4,
+     "pos6_resnum": 366,
+     "pos6": "N",
+     "pos1p_resnum": 393,
+     "pos1p": "N",
+     "pair": "NN",
+     "code": "C/U"
+    },
+    {
+     "repeat_index": 5,
+     "pos6_resnum": 398,
+     "pos6": "S",
+     "pos1p_resnum": 425,
+     "pos1p": "N",
+     "pair": "SN",
+     "code": "A"
+    },
+    {
+     "repeat_index": 6,
+     "pos6_resnum": 430,
+     "pos6": "N",
+     "pos1p_resnum": 457,
+     "pos1p": "N",
+     "pair": "NN",
+     "code": "C/U"
+    },
+    {
+     "repeat_index": 7,
+     "pos6_resnum": 462,
+     "pos6": "N",
+     "pos1p_resnum": 489,
+     "pos1p": "D",
+     "pair": "ND",
+     "code": "U"
+    },
+    {
+     "repeat_index": 8,
+     "pos6_resnum": 494,
+     "pos6": "S",
+     "pos1p_resnum": 521,
+     "pos1p": "D",
+     "pair": "SD",
+     "code": "G"
+    },
+    {
+     "repeat_index": 9,
+     "pos6_resnum": 526,
+     "pos6": "S",
+     "pos1p_resnum": 553,
+     "pos1p": "N",
+     "pair": "SN",
+     "code": "A"
+    },
+    {
+     "repeat_index": 10,
+     "pos6_resnum": 558,
+     "pos6": "N",
+     "pos1p_resnum": 585,
+     "pos1p": "N",
+     "pair": "NN",
+     "code": "C/U"
+    },
+    {
+     "repeat_index": 11,
+     "pos6_resnum": 590,
+     "pos6": "S",
+     "pos1p_resnum": 617,
+     "pos1p": "D",
+     "pair": "SD",
+     "code": "G"
+    }
+   ],
+   "ndst_code_residues": 22,
+   "n_code_residues": 22,
+   "noncanonical": [],
+   "noncanonical_ndst_only": [],
+   "array_span": [
+    270,
+    617
+   ],
+   "background_NDST_frac_in_array": 0.31,
+   "expected_by_chance_all_ndst": 0.0
+  },
+  "A0A7G9Z1B8": {
+   "n_repeats": 11,
+   "pairs": [
+    {
+     "repeat_index": 1,
+     "pos6_resnum": 262,
+     "pos6": "N",
+     "pos1p_resnum": 289,
+     "pos1p": "D",
+     "pair": "ND",
+     "code": "U"
+    },
+    {
+     "repeat_index": 2,
+     "pos6_resnum": 294,
+     "pos6": "N",
+     "pos1p_resnum": 321,
+     "pos1p": "N",
+     "pair": "NN",
+     "code": "C/U"
+    },
+    {
+     "repeat_index": 3,
+     "pos6_resnum": 326,
+     "pos6": "N",
+     "pos1p_resnum": 353,
+     "pos1p": "D",
+     "pair": "ND",
+     "code": "U"
+    },
+    {
+     "repeat_index": 4,
+     "pos6_resnum": 358,
+     "pos6": "N",
+     "pos1p_resnum": 385,
+     "pos1p": "D",
+     "pair": "ND",
+     "code": "U"
+    },
+    {
+     "repeat_index": 5,
+     "pos6_resnum": 390,
+     "pos6": "T",
+     "pos1p_resnum": 417,
+     "pos1p": "N",
+     "pair": "TN",
+     "code": "A"
+    },
+    {
+     "repeat_index": 6,
+     "pos6_resnum": 422,
+     "pos6": "S",
+     "pos1p_resnum": 449,
+     "pos1p": "N",
+     "pair": "SN",
+     "code": "A"
+    },
+    {
+     "repeat_index": 7,
+     "pos6_resnum": 454,
+     "pos6": "T",
+     "pos1p_resnum": 481,
+     "pos1p": "N",
+     "pair": "TN",
+     "code": "A"
+    },
+    {
+     "repeat_index": 8,
+     "pos6_resnum": 486,
+     "pos6": "S",
+     "pos1p_resnum": 513,
+     "pos1p": "N",
+     "pair": "SN",
+     "code": "A"
+    },
+    {
+     "repeat_index": 9,
+     "pos6_resnum": 518,
+     "pos6": "T",
+     "pos1p_resnum": 545,
+     "pos1p": "N",
+     "pair": "TN",
+     "code": "A"
+    },
+    {
+     "repeat_index": 10,
+     "pos6_resnum": 550,
+     "pos6": "N",
+     "pos1p_resnum": 577,
+     "pos1p": "D",
+     "pair": "ND",
+     "code": "U"
+    },
+    {
+     "repeat_index": 11,
+     "pos6_resnum": 582,
+     "pos6": "N",
+     "pos1p_resnum": 609,
+     "pos1p": "N",
+     "pair": "NN",
+     "code": "C/U"
+    }
+   ],
+   "ndst_code_residues": 22,
+   "n_code_residues": 22,
+   "noncanonical": [],
+   "noncanonical_ndst_only": [],
+   "array_span": [
+    262,
+    609
+   ],
+   "background_NDST_frac_in_array": 0.261,
+   "expected_by_chance_all_ndst": 0.0
+  },
+  "A0A398DD84": {
+   "n_repeats": 9,
+   "pairs": [
+    {
+     "repeat_index": 1,
+     "pos6_resnum": 260,
+     "pos6": "S",
+     "pos1p_resnum": 287,
+     "pos1p": "N",
+     "pair": "SN",
+     "code": "A"
+    },
+    {
+     "repeat_index": 2,
+     "pos6_resnum": 292,
+     "pos6": "S",
+     "pos1p_resnum": 319,
+     "pos1p": "N",
+     "pair": "SN",
+     "code": "A"
+    },
+    {
+     "repeat_index": 3,
+     "pos6_resnum": 324,
+     "pos6": "S",
+     "pos1p_resnum": 351,
+     "pos1p": "N",
+     "pair": "SN",
+     "code": "A"
+    },
+    {
+     "repeat_index": 4,
+     "pos6_resnum": 356,
+     "pos6": "G",
+     "pos1p_resnum": 383,
+     "pos1p": "T",
+     "pair": "GT",
+     "code": "?"
+    },
+    {
+     "repeat_index": 5,
+     "pos6_resnum": 388,
+     "pos6": "A",
+     "pos1p_resnum": 415,
+     "pos1p": "P",
+     "pair": "AP",
+     "code": "?"
+    },
+    {
+     "repeat_index": 6,
+     "pos6_resnum": 420,
+     "pos6": "S",
+     "pos1p_resnum": 447,
+     "pos1p": "D",
+     "pair": "SD",
+     "code": "G"
+    },
+    {
+     "repeat_index": 7,
+     "pos6_resnum": 452,
+     "pos6": "N",
+     "pos1p_resnum": 479,
+     "pos1p": "D",
+     "pair": "ND",
+     "code": "U"
+    },
+    {
+     "repeat_index": 8,
+     "pos6_resnum": 484,
+     "pos6": "N",
+     "pos1p_resnum": 511,
+     "pos1p": "T",
+     "pair": "NT",
+     "code": "C"
+    },
+    {
+     "repeat_index": 9,
+     "pos6_resnum": 580,
+     "pos6": "N",
+     "pos1p_resnum": 607,
+     "pos1p": "D",
+     "pair": "ND",
+     "code": "U"
+    }
+   ],
+   "ndst_code_residues": 15,
+   "n_code_residues": 18,
+   "noncanonical": [
+    {
+     "repeat_index": 4,
+     "pos6_resnum": 356,
+     "pos6": "G",
+     "pos1p_resnum": 383,
+     "pos1p": "T",
+     "pair": "GT",
+     "code": "?"
+    },
+    {
+     "repeat_index": 5,
+     "pos6_resnum": 388,
+     "pos6": "A",
+     "pos1p_resnum": 415,
+     "pos1p": "P",
+     "pair": "AP",
+     "code": "?"
+    }
+   ],
+   "noncanonical_ndst_only": [
+    {
+     "repeat_index": 4,
+     "pos6_resnum": 356,
+     "pos6": "G",
+     "pos1p_resnum": 383,
+     "pos1p": "T",
+     "pair": "GT",
+     "code": "?"
+    }
+   ],
+   "array_span": [
+    260,
+    607
+   ],
+   "background_NDST_frac_in_array": 0.236,
+   "expected_by_chance_all_ndst": 0.0
+  },
+  "A0A7W1BZL2": {
+   "n_repeats": 4,
+   "pairs": [
+    {
+     "repeat_index": 1,
+     "pos6_resnum": 300,
+     "pos6": "N",
+     "pos1p_resnum": 327,
+     "pos1p": "N",
+     "pair": "NN",
+     "code": "C/U"
+    },
+    {
+     "repeat_index": 2,
+     "pos6_resnum": 332,
+     "pos6": "S",
+     "pos1p_resnum": 359,
+     "pos1p": "N",
+     "pair": "SN",
+     "code": "A"
+    },
+    {
+     "repeat_index": 3,
+     "pos6_resnum": 364,
+     "pos6": "N",
+     "pos1p_resnum": 391,
+     "pos1p": "N",
+     "pair": "NN",
+     "code": "C/U"
+    },
+    {
+     "repeat_index": 4,
+     "pos6_resnum": 396,
+     "pos6": "S",
+     "pos1p_resnum": 423,
+     "pos1p": "N",
+     "pair": "SN",
+     "code": "A"
+    }
+   ],
+   "ndst_code_residues": 8,
+   "n_code_residues": 8,
+   "noncanonical": [],
+   "noncanonical_ndst_only": [],
+   "array_span": [
+    300,
+    423
+   ],
+   "background_NDST_frac_in_array": 0.274,
+   "expected_by_chance_all_ndst": 0.0
+  },
+  "A0A8B3S473": {
+   "n_repeats": 3,
+   "pairs": [
+    {
+     "repeat_index": 1,
+     "pos6_resnum": 258,
+     "pos6": "N",
+     "pos1p_resnum": 285,
+     "pos1p": "D",
+     "pair": "ND",
+     "code": "U"
+    },
+    {
+     "repeat_index": 2,
+     "pos6_resnum": 290,
+     "pos6": "S",
+     "pos1p_resnum": 317,
+     "pos1p": "N",
+     "pair": "SN",
+     "code": "A"
+    },
+    {
+     "repeat_index": 3,
+     "pos6_resnum": 322,
+     "pos6": "N",
+     "pos1p_resnum": 349,
+     "pos1p": "N",
+     "pair": "NN",
+     "code": "C/U"
+    }
+   ],
+   "ndst_code_residues": 6,
+   "n_code_residues": 6,
+   "noncanonical": [],
+   "noncanonical_ndst_only": [],
+   "array_span": [
+    258,
+    349
+   ],
+   "background_NDST_frac_in_array": 0.261,
+   "expected_by_chance_all_ndst": 0.0003
+  }
+ },
+ "context": {
+  "locus_QXIW01000036": {
+   "contig": "QXIW01000036.1 (GenBank) / NZ_QXIW01000036.1 (RefSeq) 60,670 bp",
+   "organism": "Candidatus Cryosericum hinesii SMC3",
+   "PycTM": {
+    "protein_id": "RIE11588.1",
+    "locus_tag": "SMC3_08965",
+    "nt": [
+     48278,
+     48793
+    ],
+    "strand": "+",
+    "length_aa": 171,
+    "equals_UniProt_A0A398DHC5": true
+   },
+   "cyclase_PPR_fusion": {
+    "protein_id": "RIE11589.1",
+    "locus_tag": "SMC3_08970",
+    "nt": [
+     48805,
+     51261
+    ],
+    "strand": "+",
+    "length_aa": 818,
+    "equals_UniProt_A0A398DD84": true,
+    "start_codon": "ATG",
+    "upstream30": "TGCACTGTCCGTTGTCTAGACGGGGGGGCC"
+   },
+   "intergenic_gap_nt": 11,
+   "RefSeq_annotation": {
+    "PycTM": "WP_119087644.1 (171 aa)",
+    "fusion": "WP_165846715.1 (723 aa, 49090-51261)",
+    "note": "RefSeq은 818-aa 유전자좌의 95-aa N-말단을 제외한 723-aa CDS를 주석; 그 시작 ATG 상류 30 nt에 강한 RBS 없음. UniProt A0A398DD84·GenBank RIE11589.1은 818 aa(ATGA, 상류에 GGGGGGG RBS)."
+   }
+  },
+  "archaeal_MT631560": {
+   "record": "MT631560.1 25,292 bp, Candidatus Methanophagaceae archaeon ANME-1 ERB6 clone GZfos10C7_3435991",
+   "QNO54052.1": {
+    "nt": [
+     2355,
+     4613
+    ],
+    "aas": 752,
+    "product": "hypothetical protein"
+   }
+  },
+  "sra_SRR32938007": {
+   "study": "PRJNA1244896/SRP575724",
+   "sample": "SAMN47734232",
+   "library": "WGS METAGENOMIC",
+   "desc": "NextSeq 2000 sequencing: Deep-sea hydrothermal vent metagenome of sample T526-G7",
+   "reads": 200956443,
+   "bases": 60688845786,
+   "first_public": "2025-10-23"
+  }
+ },
+ "sequence_metadata": {
+  "A0A7G9Z1B8": {
+   "length": 752,
+   "sha256": "be8168da53774ad573f253a384b43ca36e9bf92570a834ec52741000cc70d83e"
+  },
+  "A0A398DD84": {
+   "length": 818,
+   "sha256": "aea6b581118e34dabe33a609c75848e839712c8b43ad7e7f651a7d8bf5282048"
+  },
+  "A0A7W1BZL2": {
+   "length": 446,
+   "sha256": "11706272f22b34b7ec9ce5c364afa34450096914137f60907fa91526bbd9ca26"
+  },
+  "A0A8B3S473": {
+   "length": 492,
+   "sha256": "bfca9fec750dc922f47c7ecfd27b08816cae1a385eab3b6af2f9e38502291b9c"
+  },
+  "UPI001F2585DF": {
+   "length": 758,
+   "sha256": "9c4bc1414cf4109252a3d0ba26cfe8b9d4630ed5027ba1cf7f4b50ebf8beb1b6"
+  },
+  "A0A398DHC5": {
+   "length": 171,
+   "sha256": "9a63dfee4cb81937cad0d58d77bb8b5c80f47cbc6eadf1a323e3da5b48673b7d"
+  },
+  "RNA11_predicted_target": {
+   "length": 11,
+   "sha256": "f2ff50579d5a80f287f1b394e1bd9bb880e1e304af79be1a95115e68461f5f90"
+  },
+  "RNA11_composition_matched_shuffle": {
+   "length": 11,
+   "sha256": "be8f252489b4e7f48c8c0b0a82c184573907f0d21723c63a390a946cac575bff"
+  }
+ }
+}

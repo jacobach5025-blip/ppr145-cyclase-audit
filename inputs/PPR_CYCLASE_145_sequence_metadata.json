@@ -1,0 +1,34 @@
+{
+ "A0A7G9Z1B8": {
+  "length": 752,
+  "sha256": "be8168da53774ad573f253a384b43ca36e9bf92570a834ec52741000cc70d83e"
+ },
+ "A0A398DD84": {
+  "length": 818,
+  "sha256": "aea6b581118e34dabe33a609c75848e839712c8b43ad7e7f651a7d8bf5282048"
+ },
+ "A0A7W1BZL2": {
+  "length": 446,
+  "sha256": "11706272f22b34b7ec9ce5c364afa34450096914137f60907fa91526bbd9ca26"
+ },
+ "A0A8B3S473": {
+  "length": 492,
+  "sha256": "bfca9fec750dc922f47c7ecfd27b08816cae1a385eab3b6af2f9e38502291b9c"
+ },
+ "UPI001F2585DF": {
+  "length": 758,
+  "sha256": "9c4bc1414cf4109252a3d0ba26cfe8b9d4630ed5027ba1cf7f4b50ebf8beb1b6"
+ },
+ "A0A398DHC5": {
+  "length": 171,
+  "sha256": "9a63dfee4cb81937cad0d58d77bb8b5c80f47cbc6eadf1a323e3da5b48673b7d"
+ },
+ "RNA11_predicted_target": {
+  "length": 11,
+  "sha256": "f2ff50579d5a80f287f1b394e1bd9bb880e1e304af79be1a95115e68461f5f90"
+ },
+ "RNA11_composition_matched_shuffle": {
+  "length": 11,
+  "sha256": "be8f252489b4e7f48c8c0b0a82c184573907f0d21723c63a390a946cac575bff"
+ }
+}

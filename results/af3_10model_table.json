@@ -1,0 +1,3848 @@
+{
+ "update": "2026-12-27 16:45 KST",
+ "description": "AF3 #145 — 2 jobs x 5 models; chains A=protein, B=ATP, C=Mg1, D=Mg2, E=RNA",
+ "chains": {
+  "A": "A0A7G9Z1B8 protein, 752 aa (6080 atoms, 752 tokens)",
+  "B": "ATP, 31 heavy atoms (31 tokens, res 1)",
+  "C": "Mg1 (1 atom, 1 token)",
+  "D": "Mg2 (1 atom, 1 token)",
+  "E": "RNA 11 nt (231 atoms, 11 tokens)"
+ },
+ "input_checks": {
+  "pred": {
+   "name": "AF3_145_A0A7G9Z1B8_RNA11_predATP2MG",
+   "seed": "145002",
+   "seed_expected": "145002",
+   "protein_len": 752,
+   "protein_count": 1,
+   "useStructureTemplate": true,
+   "rna_seq": "UCUUAAAAAUC",
+   "rna_expected": "UCUUAAAAAUC",
+   "rna_count": 1,
+   "ligand": "CCD_ATP",
+   "ligand_count": 1,
+   "ion": "MG",
+   "ion_count": 2,
+   "packaged_input_identical": true,
+   "dialect": "alphafoldserver",
+   "version": 3
+  },
+  "shuf": {
+   "name": "AF3_145_A0A7G9Z1B8_RNA11_shufATP2MG",
+   "seed": "145003",
+   "seed_expected": "145003",
+   "protein_len": 752,
+   "protein_count": 1,
+   "useStructureTemplate": true,
+   "rna_seq": "AAUAUCUAACU",
+   "rna_expected": "AAUAUCUAACU",
+   "rna_count": 1,
+   "ligand": "CCD_ATP",
+   "ligand_count": 1,
+   "ion": "MG",
+   "ion_count": 2,
+   "packaged_input_identical": true,
+   "dialect": "alphafoldserver",
+   "version": 3
+  }
+ },
+ "rows": [
+  {
+   "job": "pred",
+   "model": 0,
+   "seed": "145002",
+   "rna_seq": "UCUUAAAAAUC",
+   "iptm": 0.78,
+   "ptm": 0.76,
+   "ranking_score": 0.79,
+   "has_clash": 0.0,
+   "fraction_disordered": 0.02,
+   "chain_iptm": [
+    0.89,
+    0.33,
+    0.38,
+    0.34,
+    0.25
+   ],
+   "chain_ptm": [
+    0.77,
+    0.4,
+    null,
+    null,
+    0.02
+   ],
+   "pair_iptm_ATP": 0.86,
+   "pair_iptm_Mg1": 0.92,
+   "pair_iptm_Mg2": 0.87,
+   "pair_iptm_RNA": 0.9,
+   "pair_iptm_ATP_RNA": 0.11,
+   "pae_min_RNA_to_A": 1.11,
+   "pae_min_A_to_RNA": 1.04,
+   "pae_min_ATP_to_A": 4.79,
+   "pae_min_A_to_ATP": 1.95,
+   "pae_min_ATP_to_RNA": 22.78,
+   "pae_min_RNA_to_ATP": 8.31,
+   "plddt_A": 88.65,
+   "plddt_ATP": 61.46,
+   "plddt_Mg1": 74.34,
+   "plddt_Mg2": 70.65,
+   "plddt_RNA": 81.3,
+   "plddt_A_cyclase": 82.25,
+   "plddt_A_ppr": 93.2,
+   "plddt_A_cterm": 91.78,
+   "rna_nt_plddt": [
+    78.78,
+    83.73,
+    85.24,
+    85.21,
+    80.78,
+    79.87,
+    83.7,
+    84.34,
+    81.24,
+    80.74,
+    70.46
+   ],
+   "d_ATP_Mg1": 2.02,
+   "d_ATP_Mg2": 2.42,
+   "d_Mg1_Mg2": 3.38,
+   "d_Mg1_protein": 2.32,
+   "d_Mg2_protein": 2.41,
+   "d_ATP_protein": 2.49,
+   "d_RNA_protein_min": 0.85,
+   "d_RNA_ATP_min": 33.61,
+   "rna_protein_pairs_lt2": 6,
+   "rna_protein_pairs_lt15": 1,
+   "rna_protein_pairs_lt4": 363,
+   "n_rna_contact_res": 44,
+   "rna_contact_res_range": [
+    266,
+    615
+   ],
+   "rna_contact_repeats": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "n_ATP_contact_res": 8,
+   "ATP_contact_res": [
+    28,
+    29,
+    31,
+    32,
+    33,
+    72,
+    74,
+    120
+   ],
+   "n_Mg_contact_res": 4,
+   "Mg_contact_res": [
+    28,
+    29,
+    32,
+    74
+   ],
+   "n_base_hb": 5,
+   "n_code_base_hb": 4,
+   "code_hb_residues": [
+    "550ASN",
+    "582ASN"
+   ],
+   "n_nt_stacking_pos1p2": 10,
+   "register": {
+    "-1": {
+     "n": 10,
+     "mean_min_dist": 11.16,
+     "min_dist": 8.92,
+     "code_match": "6/10"
+    },
+    "0": {
+     "n": 11,
+     "mean_min_dist": 7.65,
+     "min_dist": 5.17,
+     "code_match": "11/11"
+    },
+    "1": {
+     "n": 10,
+     "mean_min_dist": 4.14,
+     "min_dist": 2.6,
+     "code_match": "7/10"
+    },
+    "2": {
+     "n": 9,
+     "mean_min_dist": 5.93,
+     "min_dist": 2.14,
+     "code_match": "4/9"
+    }
+   },
+   "cat_dist": {
+    "D448->D28": 2.5,
+    "R450->I30": 4.3,
+    "E488->K70": 8.05,
+    "D492->D74": 2.32,
+    "G562->D139": 9.66,
+    "N569->R146": 9.53,
+    "R573->R150": 8.87,
+    "K608->K189": 9.12
+   },
+   "token_counts": {
+    "A": 752,
+    "B": 31,
+    "C": 1,
+    "D": 1,
+    "E": 11
+   },
+   "atom_counts": {
+    "A": 6080,
+    "B": 31,
+    "C": 1,
+    "D": 1,
+    "E": 231
+   }
+  },
+  {
+   "job": "pred",
+   "model": 1,
+   "seed": "145002",
+   "rna_seq": "UCUUAAAAAUC",
+   "iptm": 0.77,
+   "ptm": 0.78,
+   "ranking_score": 0.78,
+   "has_clash": 0.0,
+   "fraction_disordered": 0.02,
+   "chain_iptm": [
+    0.88,
+    0.3,
+    0.35,
+    0.33,
+    0.26
+   ],
+   "chain_ptm": [
+    0.78,
+    0.4,
+    null,
+    null,
+    0.02
+   ],
+   "pair_iptm_ATP": 0.83,
+   "pair_iptm_Mg1": 0.92,
+   "pair_iptm_Mg2": 0.86,
+   "pair_iptm_RNA": 0.92,
+   "pair_iptm_ATP_RNA": 0.11,
+   "pae_min_RNA_to_A": 1.05,
+   "pae_min_A_to_RNA": 1.04,
+   "pae_min_ATP_to_A": 5.6,
+   "pae_min_A_to_ATP": 2.69,
+   "pae_min_ATP_to_RNA": 24.09,
+   "pae_min_RNA_to_ATP": 8.17,
+   "plddt_A": 89.33,
+   "plddt_ATP": 59.24,
+   "plddt_Mg1": 77.31,
+   "plddt_Mg2": 67.21,
+   "plddt_RNA": 82.28,
+   "plddt_A_cyclase": 84.1,
+   "plddt_A_ppr": 93.26,
+   "plddt_A_cterm": 91.91,
+   "rna_nt_plddt": [
+    79.32,
+    84.2,
+    85.82,
+    85.68,
+    81.79,
+    82.57,
+    85.84,
+    86.04,
+    82.48,
+    80.48,
+    70.29
+   ],
+   "d_ATP_Mg1": 2.46,
+   "d_ATP_Mg2": 2.26,
+   "d_Mg1_Mg2": 3.28,
+   "d_Mg1_protein": 2.17,
+   "d_Mg2_protein": 2.01,
+   "d_ATP_protein": 1.65,
+   "d_RNA_protein_min": 1.08,
+   "d_RNA_ATP_min": 30.92,
+   "rna_protein_pairs_lt2": 9,
+   "rna_protein_pairs_lt15": 2,
+   "rna_protein_pairs_lt4": 354,
+   "n_rna_contact_res": 41,
+   "rna_contact_res_range": [
+    291,
+    615
+   ],
+   "rna_contact_repeats": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "n_ATP_contact_res": 7,
+   "ATP_contact_res": [
+    28,
+    31,
+    32,
+    33,
+    72,
+    74,
+    149
+   ],
+   "n_Mg_contact_res": 4,
+   "Mg_contact_res": [
+    28,
+    29,
+    32,
+    74
+   ],
+   "n_base_hb": 6,
+   "n_code_base_hb": 6,
+   "code_hb_residues": [
+    "550ASN",
+    "577ASP",
+    "582ASN",
+    "609ASN"
+   ],
+   "n_nt_stacking_pos1p2": 10,
+   "register": {
+    "-1": {
+     "n": 10,
+     "mean_min_dist": 11.24,
+     "min_dist": 9.21,
+     "code_match": "6/10"
+    },
+    "0": {
+     "n": 11,
+     "mean_min_dist": 7.79,
+     "min_dist": 5.28,
+     "code_match": "11/11"
+    },
+    "1": {
+     "n": 10,
+     "mean_min_dist": 4.33,
+     "min_dist": 2.55,
+     "code_match": "7/10"
+    },
+    "2": {
+     "n": 9,
+     "mean_min_dist": 5.96,
+     "min_dist": 1.96,
+     "code_match": "4/9"
+    }
+   },
+   "cat_dist": {
+    "D448->D28": 2.5,
+    "R450->I30": 4.63,
+    "E488->K70": 8.4,
+    "D492->D74": 2.01,
+    "G562->D139": 11.5,
+    "N569->R146": 6.99,
+    "R573->R150": 5.88,
+    "K608->K189": 7.79
+   },
+   "token_counts": {
+    "A": 752,
+    "B": 31,
+    "C": 1,
+    "D": 1,
+    "E": 11
+   },
+   "atom_counts": {
+    "A": 6080,
+    "B": 31,
+    "C": 1,
+    "D": 1,
+    "E": 231
+   }
+  },
+  {
+   "job": "pred",
+   "model": 2,
+   "seed": "145002",
+   "rna_seq": "UCUUAAAAAUC",
+   "iptm": 0.76,
+   "ptm": 0.76,
+   "ranking_score": 0.77,
+   "has_clash": 0.0,
+   "fraction_disordered": 0.02,
+   "chain_iptm": [
+    0.87,
+    0.31,
+    0.35,
+    0.32,
+    0.25
+   ],
+   "chain_ptm": [
+    0.76,
+    0.41,
+    null,
+    null,
+    0.02
+   ],
+   "pair_iptm_ATP": 0.85,
+   "pair_iptm_Mg1": 0.9,
+   "pair_iptm_Mg2": 0.83,
+   "pair_iptm_RNA": 0.91,
+   "pair_iptm_ATP_RNA": 0.1,
+   "pae_min_RNA_to_A": 1.09,
+   "pae_min_A_to_RNA": 1.06,
+   "pae_min_ATP_to_A": 4.89,
+   "pae_min_A_to_ATP": 2.32,
+   "pae_min_ATP_to_RNA": 23.55,
+   "pae_min_RNA_to_ATP": 9.2,
+   "plddt_A": 88.76,
+   "plddt_ATP": 60.14,
+   "plddt_Mg1": 68.0,
+   "plddt_Mg2": 68.32,
+   "plddt_RNA": 81.55,
+   "plddt_A_cyclase": 82.81,
+   "plddt_A_ppr": 92.91,
+   "plddt_A_cterm": 92.12,
+   "rna_nt_plddt": [
+    76.51,
+    83.08,
+    85.57,
+    85.2,
+    80.83,
+    81.03,
+    84.45,
+    84.88,
+    81.66,
+    81.06,
+    72.53
+   ],
+   "d_ATP_Mg1": 3.43,
+   "d_ATP_Mg2": 1.68,
+   "d_Mg1_Mg2": 2.83,
+   "d_Mg1_protein": 1.68,
+   "d_Mg2_protein": 2.2,
+   "d_ATP_protein": 2.09,
+   "d_RNA_protein_min": 0.56,
+   "d_RNA_ATP_min": 30.83,
+   "rna_protein_pairs_lt2": 9,
+   "rna_protein_pairs_lt15": 3,
+   "rna_protein_pairs_lt4": 489,
+   "n_rna_contact_res": 42,
+   "rna_contact_res_range": [
+    291,
+    615
+   ],
+   "rna_contact_repeats": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "n_ATP_contact_res": 10,
+   "ATP_contact_res": [
+    28,
+    29,
+    30,
+    31,
+    33,
+    72,
+    73,
+    74,
+    120,
+    149
+   ],
+   "n_Mg_contact_res": 4,
+   "Mg_contact_res": [
+    28,
+    29,
+    74,
+    120
+   ],
+   "n_base_hb": 5,
+   "n_code_base_hb": 5,
+   "code_hb_residues": [
+    "550ASN",
+    "582ASN",
+    "609ASN"
+   ],
+   "n_nt_stacking_pos1p2": 11,
+   "register": {
+    "-1": {
+     "n": 10,
+     "mean_min_dist": 11.26,
+     "min_dist": 9.21,
+     "code_match": "6/10"
+    },
+    "0": {
+     "n": 11,
+     "mean_min_dist": 7.53,
+     "min_dist": 5.27,
+     "code_match": "11/11"
+    },
+    "1": {
+     "n": 10,
+     "mean_min_dist": 4.27,
+     "min_dist": 2.62,
+     "code_match": "7/10"
+    },
+    "2": {
+     "n": 9,
+     "mean_min_dist": 5.65,
+     "min_dist": 2.04,
+     "code_match": "4/9"
+    }
+   },
+   "cat_dist": {
+    "D448->D28": 1.68,
+    "R450->I30": 2.86,
+    "E488->K70": 9.32,
+    "D492->D74": 2.01,
+    "G562->D139": 11.81,
+    "N569->R146": 7.36,
+    "R573->R150": 5.94,
+    "K608->K189": 7.81
+   },
+   "token_counts": {
+    "A": 752,
+    "B": 31,
+    "C": 1,
+    "D": 1,
+    "E": 11
+   },
+   "atom_counts": {
+    "A": 6080,
+    "B": 31,
+    "C": 1,
+    "D": 1,
+    "E": 231
+   }
+  },
+  {
+   "job": "pred",
+   "model": 3,
+   "seed": "145002",
+   "rna_seq": "UCUUAAAAAUC",
+   "iptm": 0.75,
+   "ptm": 0.76,
+   "ranking_score": 0.77,
+   "has_clash": 0.0,
+   "fraction_disordered": 0.02,
+   "chain_iptm": [
+    0.87,
+    0.3,
+    0.35,
+    0.32,
+    0.25
+   ],
+   "chain_ptm": [
+    0.76,
+    0.41,
+    null,
+    null,
+    0.02
+   ],
+   "pair_iptm_ATP": 0.84,
+   "pair_iptm_Mg1": 0.91,
+   "pair_iptm_Mg2": 0.82,
+   "pair_iptm_RNA": 0.91,
+   "pair_iptm_ATP_RNA": 0.1,
+   "pae_min_RNA_to_A": 1.09,
+   "pae_min_A_to_RNA": 1.04,
+   "pae_min_ATP_to_A": 5.45,
+   "pae_min_A_to_ATP": 2.52,
+   "pae_min_ATP_to_RNA": 23.57,
+   "pae_min_RNA_to_ATP": 9.73,
+   "plddt_A": 88.67,
+   "plddt_ATP": 62.16,
+   "plddt_Mg1": 68.26,
+   "plddt_Mg2": 67.98,
+   "plddt_RNA": 82.38,
+   "plddt_A_cyclase": 81.8,
+   "plddt_A_ppr": 93.38,
+   "plddt_A_cterm": 92.29,
+   "rna_nt_plddt": [
+    79.02,
+    84.39,
+    86.41,
+    85.76,
+    82.49,
+    82.91,
+    84.5,
+    84.59,
+    82.63,
+    81.81,
+    71.33
+   ],
+   "d_ATP_Mg1": 1.91,
+   "d_ATP_Mg2": 2.06,
+   "d_Mg1_Mg2": 1.8,
+   "d_Mg1_protein": 1.5,
+   "d_Mg2_protein": 2.41,
+   "d_ATP_protein": 2.09,
+   "d_RNA_protein_min": 1.53,
+   "d_RNA_ATP_min": 33.87,
+   "rna_protein_pairs_lt2": 4,
+   "rna_protein_pairs_lt15": 0,
+   "rna_protein_pairs_lt4": 484,
+   "n_rna_contact_res": 44,
+   "rna_contact_res_range": [
+    266,
+    615
+   ],
+   "rna_contact_repeats": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "n_ATP_contact_res": 11,
+   "ATP_contact_res": [
+    28,
+    29,
+    30,
+    31,
+    32,
+    72,
+    74,
+    120,
+    149,
+    152,
+    153
+   ],
+   "n_Mg_contact_res": 3,
+   "Mg_contact_res": [
+    28,
+    29,
+    74
+   ],
+   "n_base_hb": 3,
+   "n_code_base_hb": 2,
+   "code_hb_residues": [
+    "550ASN",
+    "582ASN"
+   ],
+   "n_nt_stacking_pos1p2": 11,
+   "register": {
+    "-1": {
+     "n": 10,
+     "mean_min_dist": 10.2,
+     "min_dist": 8.1,
+     "code_match": "6/10"
+    },
+    "0": {
+     "n": 11,
+     "mean_min_dist": 6.75,
+     "min_dist": 5.13,
+     "code_match": "11/11"
+    },
+    "1": {
+     "n": 10,
+     "mean_min_dist": 3.68,
+     "min_dist": 2.39,
+     "code_match": "7/10"
+    },
+    "2": {
+     "n": 9,
+     "mean_min_dist": 6.55,
+     "min_dist": 2.75,
+     "code_match": "4/9"
+    }
+   },
+   "cat_dist": {
+    "D448->D28": 1.5,
+    "R450->I30": 3.71,
+    "E488->K70": 9.15,
+    "D492->D74": 1.92,
+    "G562->D139": 13.52,
+    "N569->R146": 7.37,
+    "R573->R150": 4.19,
+    "K608->K189": 6.1
+   },
+   "token_counts": {
+    "A": 752,
+    "B": 31,
+    "C": 1,
+    "D": 1,
+    "E": 11
+   },
+   "atom_counts": {
+    "A": 6080,
+    "B": 31,
+    "C": 1,
+    "D": 1,
+    "E": 231
+   }
+  },
+  {
+   "job": "pred",
+   "model": 4,
+   "seed": "145002",
+   "rna_seq": "UCUUAAAAAUC",
+   "iptm": 0.76,
+   "ptm": 0.75,
+   "ranking_score": 0.76,
+   "has_clash": 0.0,
+   "fraction_disordered": 0.0,
+   "chain_iptm": [
+    0.9,
+    0.31,
+    0.37,
+    0.35,
+    0.25
+   ],
+   "chain_ptm": [
+    0.75,
+    0.42,
+    null,
+    null,
+    0.02
+   ],
+   "pair_iptm_ATP": 0.85,
+   "pair_iptm_Mg1": 0.94,
+   "pair_iptm_Mg2": 0.9,
+   "pair_iptm_RNA": 0.91,
+   "pair_iptm_ATP_RNA": 0.09,
+   "pae_min_RNA_to_A": 1.12,
+   "pae_min_A_to_RNA": 1.05,
+   "pae_min_ATP_to_A": 5.06,
+   "pae_min_A_to_ATP": 2.28,
+   "pae_min_ATP_to_RNA": 23.97,
+   "pae_min_RNA_to_ATP": 10.04,
+   "plddt_A": 89.04,
+   "plddt_ATP": 61.74,
+   "plddt_Mg1": 85.22,
+   "plddt_Mg2": 78.67,
+   "plddt_RNA": 79.21,
+   "plddt_A_cyclase": 83.01,
+   "plddt_A_ppr": 93.26,
+   "plddt_A_cterm": 92.04,
+   "rna_nt_plddt": [
+    77.92,
+    83.29,
+    84.9,
+    82.86,
+    76.09,
+    76.53,
+    79.04,
+    80.91,
+    80.67,
+    80.34,
+    69.15
+   ],
+   "d_ATP_Mg1": 2.37,
+   "d_ATP_Mg2": 1.57,
+   "d_Mg1_Mg2": 3.18,
+   "d_Mg1_protein": 2.04,
+   "d_Mg2_protein": 1.78,
+   "d_ATP_protein": 2.65,
+   "d_RNA_protein_min": 2.07,
+   "d_RNA_ATP_min": 33.04,
+   "rna_protein_pairs_lt2": 0,
+   "rna_protein_pairs_lt15": 0,
+   "rna_protein_pairs_lt4": 355,
+   "n_rna_contact_res": 39,
+   "rna_contact_res_range": [
+    266,
+    611
+   ],
+   "rna_contact_repeats": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "n_ATP_contact_res": 10,
+   "ATP_contact_res": [
+    28,
+    29,
+    30,
+    31,
+    32,
+    72,
+    73,
+    74,
+    120,
+    149
+   ],
+   "n_Mg_contact_res": 5,
+   "Mg_contact_res": [
+    28,
+    29,
+    32,
+    74,
+    120
+   ],
+   "n_base_hb": 4,
+   "n_code_base_hb": 4,
+   "code_hb_residues": [
+    "481ASN",
+    "545ASN",
+    "550ASN"
+   ],
+   "n_nt_stacking_pos1p2": 11,
+   "register": {
+    "-1": {
+     "n": 10,
+     "mean_min_dist": 9.55,
+     "min_dist": 8.24,
+     "code_match": "6/10"
+    },
+    "0": {
+     "n": 11,
+     "mean_min_dist": 5.97,
+     "min_dist": 4.78,
+     "code_match": "11/11"
+    },
+    "1": {
+     "n": 10,
+     "mean_min_dist": 3.39,
+     "min_dist": 2.14,
+     "code_match": "7/10"
+    },
+    "2": {
+     "n": 9,
+     "mean_min_dist": 8.42,
+     "min_dist": 7.31,
+     "code_match": "4/9"
+    }
+   },
+   "cat_dist": {
+    "D448->D28": 1.85,
+    "R450->I30": 3.51,
+    "E488->K70": 8.86,
+    "D492->D74": 1.78,
+    "G562->D139": 11.99,
+    "N569->R146": 8.17,
+    "R573->R150": 6.6,
+    "K608->K189": 10.82
+   },
+   "token_counts": {
+    "A": 752,
+    "B": 31,
+    "C": 1,
+    "D": 1,
+    "E": 11
+   },
+   "atom_counts": {
+    "A": 6080,
+    "B": 31,
+    "C": 1,
+    "D": 1,
+    "E": 231
+   }
+  },
+  {
+   "job": "shuf",
+   "model": 0,
+   "seed": "145003",
+   "rna_seq": "AAUAUCUAACU",
+   "iptm": 0.79,
+   "ptm": 0.75,
+   "ranking_score": 0.79,
+   "has_clash": 0.0,
+   "fraction_disordered": 0.02,
+   "chain_iptm": [
+    0.9,
+    0.39,
+    0.42,
+    0.38,
+    0.24
+   ],
+   "chain_ptm": [
+    0.75,
+    0.42,
+    null,
+    null,
+    0.02
+   ],
+   "pair_iptm_ATP": 0.89,
+   "pair_iptm_Mg1": 0.94,
+   "pair_iptm_Mg2": 0.9,
+   "pair_iptm_RNA": 0.87,
+   "pair_iptm_ATP_RNA": 0.11,
+   "pae_min_RNA_to_A": 1.81,
+   "pae_min_A_to_RNA": 2.7,
+   "pae_min_ATP_to_A": 3.3,
+   "pae_min_A_to_ATP": 1.58,
+   "pae_min_ATP_to_RNA": 20.69,
+   "pae_min_RNA_to_ATP": 11.65,
+   "plddt_A": 88.03,
+   "plddt_ATP": 69.4,
+   "plddt_Mg1": 86.21,
+   "plddt_Mg2": 80.87,
+   "plddt_RNA": 77.2,
+   "plddt_A_cyclase": 81.5,
+   "plddt_A_ppr": 92.45,
+   "plddt_A_cterm": 91.89,
+   "rna_nt_plddt": [
+    63.62,
+    70.63,
+    76.05,
+    76.19,
+    78.94,
+    80.44,
+    79.03,
+    79.52,
+    81.52,
+    84.21,
+    81.14
+   ],
+   "d_ATP_Mg1": 2.0,
+   "d_ATP_Mg2": 2.47,
+   "d_Mg1_Mg2": 3.29,
+   "d_Mg1_protein": 2.04,
+   "d_Mg2_protein": 2.0,
+   "d_ATP_protein": 2.44,
+   "d_RNA_protein_min": 0.47,
+   "d_RNA_ATP_min": 32.81,
+   "rna_protein_pairs_lt2": 39,
+   "rna_protein_pairs_lt15": 22,
+   "rna_protein_pairs_lt4": 449,
+   "n_rna_contact_res": 37,
+   "rna_contact_res_range": [
+    259,
+    611
+   ],
+   "rna_contact_repeats": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "n_ATP_contact_res": 10,
+   "ATP_contact_res": [
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    72,
+    73,
+    74,
+    120
+   ],
+   "n_Mg_contact_res": 4,
+   "Mg_contact_res": [
+    28,
+    29,
+    32,
+    74
+   ],
+   "n_base_hb": 2,
+   "n_code_base_hb": 2,
+   "code_hb_residues": [
+    "545ASN"
+   ],
+   "n_nt_stacking_pos1p2": 10,
+   "register": {
+    "-1": {
+     "n": 10,
+     "mean_min_dist": 5.02,
+     "min_dist": 3.54,
+     "code_match": "5/10"
+    },
+    "0": {
+     "n": 11,
+     "mean_min_dist": 4.83,
+     "min_dist": 2.56,
+     "code_match": "4/11"
+    },
+    "1": {
+     "n": 10,
+     "mean_min_dist": 10.11,
+     "min_dist": 8.11,
+     "code_match": "4/10"
+    },
+    "2": {
+     "n": 9,
+     "mean_min_dist": 14.59,
+     "min_dist": 9.88,
+     "code_match": "1/9"
+    }
+   },
+   "cat_dist": {
+    "D448->D28": 2.15,
+    "R450->I30": 3.65,
+    "E488->K70": 9.55,
+    "D492->D74": 2.0,
+    "G562->D139": 11.15,
+    "N569->R146": 11.2,
+    "R573->R150": 9.42,
+    "K608->K189": 11.08
+   },
+   "token_counts": {
+    "A": 752,
+    "B": 31,
+    "C": 1,
+    "D": 1,
+    "E": 11
+   },
+   "atom_counts": {
+    "A": 6080,
+    "B": 31,
+    "C": 1,
+    "D": 1,
+    "E": 231
+   }
+  },
+  {
+   "job": "shuf",
+   "model": 1,
+   "seed": "145003",
+   "rna_seq": "AAUAUCUAACU",
+   "iptm": 0.73,
+   "ptm": 0.71,
+   "ranking_score": 0.73,
+   "has_clash": 0.0,
+   "fraction_disordered": 0.02,
+   "chain_iptm": [
+    0.83,
+    0.28,
+    0.35,
+    0.31,
+    0.22
+   ],
+   "chain_ptm": [
+    0.71,
+    0.39,
+    null,
+    null,
+    0.02
+   ],
+   "pair_iptm_ATP": 0.82,
+   "pair_iptm_Mg1": 0.91,
+   "pair_iptm_Mg2": 0.8,
+   "pair_iptm_RNA": 0.82,
+   "pair_iptm_ATP_RNA": 0.05,
+   "pae_min_RNA_to_A": 2.91,
+   "pae_min_A_to_RNA": 3.27,
+   "pae_min_ATP_to_A": 5.96,
+   "pae_min_A_to_ATP": 2.71,
+   "pae_min_ATP_to_RNA": 25.26,
+   "pae_min_RNA_to_ATP": 15.57,
+   "plddt_A": 87.87,
+   "plddt_ATP": 56.05,
+   "plddt_Mg1": 70.68,
+   "plddt_Mg2": 59.66,
+   "plddt_RNA": 71.16,
+   "plddt_A_cyclase": 82.25,
+   "plddt_A_ppr": 91.61,
+   "plddt_A_cterm": 91.86,
+   "rna_nt_plddt": [
+    56.72,
+    63.74,
+    68.6,
+    68.72,
+    71.97,
+    76.08,
+    73.71,
+    74.52,
+    76.77,
+    79.4,
+    74.75
+   ],
+   "d_ATP_Mg1": 2.03,
+   "d_ATP_Mg2": 2.41,
+   "d_Mg1_Mg2": 2.96,
+   "d_Mg1_protein": 2.59,
+   "d_Mg2_protein": 2.6,
+   "d_ATP_protein": 2.85,
+   "d_RNA_protein_min": 1.64,
+   "d_RNA_ATP_min": 31.59,
+   "rna_protein_pairs_lt2": 4,
+   "rna_protein_pairs_lt15": 0,
+   "rna_protein_pairs_lt4": 352,
+   "n_rna_contact_res": 36,
+   "rna_contact_res_range": [
+    291,
+    615
+   ],
+   "rna_contact_repeats": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "n_ATP_contact_res": 7,
+   "ATP_contact_res": [
+    28,
+    29,
+    31,
+    72,
+    74,
+    149,
+    150
+   ],
+   "n_Mg_contact_res": 4,
+   "Mg_contact_res": [
+    28,
+    29,
+    32,
+    74
+   ],
+   "n_base_hb": 2,
+   "n_code_base_hb": 2,
+   "code_hb_residues": [
+    "321ASN",
+    "545ASN"
+   ],
+   "n_nt_stacking_pos1p2": 10,
+   "register": {
+    "-1": {
+     "n": 10,
+     "mean_min_dist": 5.89,
+     "min_dist": 4.59,
+     "code_match": "5/10"
+    },
+    "0": {
+     "n": 11,
+     "mean_min_dist": 4.13,
+     "min_dist": 2.43,
+     "code_match": "4/11"
+    },
+    "1": {
+     "n": 10,
+     "mean_min_dist": 8.09,
+     "min_dist": 6.02,
+     "code_match": "4/10"
+    },
+    "2": {
+     "n": 9,
+     "mean_min_dist": 12.68,
+     "min_dist": 8.31,
+     "code_match": "1/9"
+    }
+   },
+   "cat_dist": {
+    "D448->D28": 2.6,
+    "R450->I30": 4.11,
+    "E488->K70": 8.81,
+    "D492->D74": 2.64,
+    "G562->D139": 12.67,
+    "N569->R146": 5.61,
+    "R573->R150": 3.48,
+    "K608->K189": 5.57
+   },
+   "token_counts": {
+    "A": 752,
+    "B": 31,
+    "C": 1,
+    "D": 1,
+    "E": 11
+   },
+   "atom_counts": {
+    "A": 6080,
+    "B": 31,
+    "C": 1,
+    "D": 1,
+    "E": 231
+   }
+  },
+  {
+   "job": "shuf",
+   "model": 2,
+   "seed": "145003",
+   "rna_seq": "AAUAUCUAACU",
+   "iptm": 0.73,
+   "ptm": 0.69,
+   "ranking_score": 0.73,
+   "has_clash": 0.0,
+   "fraction_disordered": 0.02,
+   "chain_iptm": [
+    0.84,
+    0.3,
+    0.35,
+    0.31,
+    0.22
+   ],
+   "chain_ptm": [
+    0.7,
+    0.39,
+    null,
+    null,
+    0.02
+   ],
+   "pair_iptm_ATP": 0.83,
+   "pair_iptm_Mg1": 0.88,
+   "pair_iptm_Mg2": 0.8,
+   "pair_iptm_RNA": 0.84,
+   "pair_iptm_ATP_RNA": 0.05,
+   "pae_min_RNA_to_A": 2.07,
+   "pae_min_A_to_RNA": 2.5,
+   "pae_min_ATP_to_A": 5.23,
+   "pae_min_A_to_ATP": 2.2,
+   "pae_min_ATP_to_RNA": 23.3,
+   "pae_min_RNA_to_ATP": 15.0,
+   "plddt_A": 88.33,
+   "plddt_ATP": 58.79,
+   "plddt_Mg1": 66.11,
+   "plddt_Mg2": 69.78,
+   "plddt_RNA": 74.71,
+   "plddt_A_cyclase": 82.84,
+   "plddt_A_ppr": 92.06,
+   "plddt_A_cterm": 92.15,
+   "rna_nt_plddt": [
+    61.49,
+    68.73,
+    73.62,
+    72.13,
+    76.5,
+    77.57,
+    77.97,
+    77.5,
+    79.78,
+    81.11,
+    77.51
+   ],
+   "d_ATP_Mg1": 2.58,
+   "d_ATP_Mg2": 1.67,
+   "d_Mg1_Mg2": 1.63,
+   "d_Mg1_protein": 2.1,
+   "d_Mg2_protein": 1.87,
+   "d_ATP_protein": 2.47,
+   "d_RNA_protein_min": 1.12,
+   "d_RNA_ATP_min": 33.76,
+   "rna_protein_pairs_lt2": 8,
+   "rna_protein_pairs_lt15": 1,
+   "rna_protein_pairs_lt4": 426,
+   "n_rna_contact_res": 41,
+   "rna_contact_res_range": [
+    262,
+    611
+   ],
+   "rna_contact_repeats": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "n_ATP_contact_res": 10,
+   "ATP_contact_res": [
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    72,
+    73,
+    74,
+    120
+   ],
+   "n_Mg_contact_res": 4,
+   "Mg_contact_res": [
+    28,
+    29,
+    32,
+    74
+   ],
+   "n_base_hb": 2,
+   "n_code_base_hb": 2,
+   "code_hb_residues": [
+    "289ASP",
+    "545ASN"
+   ],
+   "n_nt_stacking_pos1p2": 11,
+   "register": {
+    "-1": {
+     "n": 10,
+     "mean_min_dist": 5.24,
+     "min_dist": 4.23,
+     "code_match": "5/10"
+    },
+    "0": {
+     "n": 11,
+     "mean_min_dist": 3.62,
+     "min_dist": 2.51,
+     "code_match": "4/11"
+    },
+    "1": {
+     "n": 10,
+     "mean_min_dist": 9.44,
+     "min_dist": 7.56,
+     "code_match": "4/10"
+    },
+    "2": {
+     "n": 9,
+     "mean_min_dist": 15.88,
+     "min_dist": 14.16,
+     "code_match": "1/9"
+    }
+   },
+   "cat_dist": {
+    "D448->D28": 2.1,
+    "R450->I30": 3.82,
+    "E488->K70": 8.95,
+    "D492->D74": 1.87,
+    "G562->D139": 10.93,
+    "N569->R146": 9.26,
+    "R573->R150": 7.86,
+    "K608->K189": 10.66
+   },
+   "token_counts": {
+    "A": 752,
+    "B": 31,
+    "C": 1,
+    "D": 1,
+    "E": 11
+   },
+   "atom_counts": {
+    "A": 6080,
+    "B": 31,
+    "C": 1,
+    "D": 1,
+    "E": 231
+   }
+  },
+  {
+   "job": "shuf",
+   "model": 3,
+   "seed": "145003",
+   "rna_seq": "AAUAUCUAACU",
+   "iptm": 0.72,
+   "ptm": 0.71,
+   "ranking_score": 0.73,
+   "has_clash": 0.0,
+   "fraction_disordered": 0.02,
+   "chain_iptm": [
+    0.84,
+    0.29,
+    0.33,
+    0.3,
+    0.23
+   ],
+   "chain_ptm": [
+    0.72,
+    0.4,
+    null,
+    null,
+    0.02
+   ],
+   "pair_iptm_ATP": 0.83,
+   "pair_iptm_Mg1": 0.85,
+   "pair_iptm_Mg2": 0.8,
+   "pair_iptm_RNA": 0.86,
+   "pair_iptm_ATP_RNA": 0.06,
+   "pae_min_RNA_to_A": 1.84,
+   "pae_min_A_to_RNA": 2.62,
+   "pae_min_ATP_to_A": 5.88,
+   "pae_min_A_to_ATP": 2.69,
+   "pae_min_ATP_to_RNA": 24.65,
+   "pae_min_RNA_to_ATP": 15.25,
+   "plddt_A": 87.89,
+   "plddt_ATP": 58.09,
+   "plddt_Mg1": 59.66,
+   "plddt_Mg2": 66.95,
+   "plddt_RNA": 74.58,
+   "plddt_A_cyclase": 82.01,
+   "plddt_A_ppr": 91.86,
+   "plddt_A_cterm": 91.76,
+   "rna_nt_plddt": [
+    58.43,
+    65.99,
+    71.35,
+    70.16,
+    75.93,
+    78.62,
+    77.08,
+    80.4,
+    81.29,
+    83.34,
+    80.24
+   ],
+   "d_ATP_Mg1": 1.95,
+   "d_ATP_Mg2": 1.42,
+   "d_Mg1_Mg2": 3.69,
+   "d_Mg1_protein": 1.73,
+   "d_Mg2_protein": 2.36,
+   "d_ATP_protein": 2.16,
+   "d_RNA_protein_min": 0.77,
+   "d_RNA_ATP_min": 32.26,
+   "rna_protein_pairs_lt2": 8,
+   "rna_protein_pairs_lt15": 5,
+   "rna_protein_pairs_lt4": 374,
+   "n_rna_contact_res": 41,
+   "rna_contact_res_range": [
+    291,
+    615
+   ],
+   "rna_contact_repeats": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "n_ATP_contact_res": 9,
+   "ATP_contact_res": [
+    28,
+    29,
+    31,
+    32,
+    33,
+    72,
+    74,
+    120,
+    149
+   ],
+   "n_Mg_contact_res": 3,
+   "Mg_contact_res": [
+    28,
+    29,
+    74
+   ],
+   "n_base_hb": 3,
+   "n_code_base_hb": 3,
+   "code_hb_residues": [
+    "294ASN",
+    "545ASN"
+   ],
+   "n_nt_stacking_pos1p2": 10,
+   "register": {
+    "-1": {
+     "n": 10,
+     "mean_min_dist": 5.48,
+     "min_dist": 2.57,
+     "code_match": "5/10"
+    },
+    "0": {
+     "n": 11,
+     "mean_min_dist": 4.2,
+     "min_dist": 2.49,
+     "code_match": "4/11"
+    },
+    "1": {
+     "n": 10,
+     "mean_min_dist": 8.63,
+     "min_dist": 8.02,
+     "code_match": "4/10"
+    },
+    "2": {
+     "n": 9,
+     "mean_min_dist": 14.06,
+     "min_dist": 9.96,
+     "code_match": "1/9"
+    }
+   },
+   "cat_dist": {
+    "D448->D28": 2.36,
+    "R450->I30": 4.01,
+    "E488->K70": 7.68,
+    "D492->D74": 1.73,
+    "G562->D139": 9.92,
+    "N569->R146": 7.73,
+    "R573->R150": 5.64,
+    "K608->K189": 7.68
+   },
+   "token_counts": {
+    "A": 752,
+    "B": 31,
+    "C": 1,
+    "D": 1,
+    "E": 11
+   },
+   "atom_counts": {
+    "A": 6080,
+    "B": 31,
+    "C": 1,
+    "D": 1,
+    "E": 231
+   }
+  },
+  {
+   "job": "shuf",
+   "model": 4,
+   "seed": "145003",
+   "rna_seq": "AAUAUCUAACU",
+   "iptm": 0.71,
+   "ptm": 0.68,
+   "ranking_score": 0.71,
+   "has_clash": 0.0,
+   "fraction_disordered": 0.02,
+   "chain_iptm": [
+    0.84,
+    0.28,
+    0.33,
+    0.31,
+    0.23
+   ],
+   "chain_ptm": [
+    0.69,
+    0.4,
+    null,
+    null,
+    0.02
+   ],
+   "pair_iptm_ATP": 0.82,
+   "pair_iptm_Mg1": 0.89,
+   "pair_iptm_Mg2": 0.8,
+   "pair_iptm_RNA": 0.85,
+   "pair_iptm_ATP_RNA": 0.06,
+   "pae_min_RNA_to_A": 1.75,
+   "pae_min_A_to_RNA": 2.61,
+   "pae_min_ATP_to_A": 5.81,
+   "pae_min_A_to_ATP": 2.68,
+   "pae_min_ATP_to_RNA": 25.59,
+   "pae_min_RNA_to_ATP": 14.48,
+   "plddt_A": 88.08,
+   "plddt_ATP": 56.46,
+   "plddt_Mg1": 66.87,
+   "plddt_Mg2": 65.86,
+   "plddt_RNA": 74.46,
+   "plddt_A_cyclase": 82.97,
+   "plddt_A_ppr": 91.53,
+   "plddt_A_cterm": 91.93,
+   "rna_nt_plddt": [
+    69.32,
+    72.42,
+    75.96,
+    73.85,
+    72.41,
+    75.84,
+    78.88,
+    79.67,
+    76.94,
+    75.81,
+    68.25
+   ],
+   "d_ATP_Mg1": 3.01,
+   "d_ATP_Mg2": 1.05,
+   "d_Mg1_Mg2": 2.56,
+   "d_Mg1_protein": 2.08,
+   "d_Mg2_protein": 2.25,
+   "d_ATP_protein": 2.14,
+   "d_RNA_protein_min": 1.21,
+   "d_RNA_ATP_min": 34.35,
+   "rna_protein_pairs_lt2": 9,
+   "rna_protein_pairs_lt15": 2,
+   "rna_protein_pairs_lt4": 456,
+   "n_rna_contact_res": 44,
+   "rna_contact_res_range": [
+    291,
+    615
+   ],
+   "rna_contact_repeats": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "n_ATP_contact_res": 9,
+   "ATP_contact_res": [
+    28,
+    29,
+    31,
+    32,
+    72,
+    74,
+    120,
+    149,
+    152
+   ],
+   "n_Mg_contact_res": 3,
+   "Mg_contact_res": [
+    28,
+    29,
+    74
+   ],
+   "n_base_hb": 9,
+   "n_code_base_hb": 9,
+   "code_hb_residues": [
+    "294ASN",
+    "326ASN",
+    "353ASP",
+    "518THR",
+    "545ASN",
+    "550ASN",
+    "577ASP"
+   ],
+   "n_nt_stacking_pos1p2": 11,
+   "register": {
+    "-1": {
+     "n": 10,
+     "mean_min_dist": 9.24,
+     "min_dist": 7.23,
+     "code_match": "5/10"
+    },
+    "0": {
+     "n": 11,
+     "mean_min_dist": 5.79,
+     "min_dist": 4.61,
+     "code_match": "4/11"
+    },
+    "1": {
+     "n": 10,
+     "mean_min_dist": 3.26,
+     "min_dist": 1.84,
+     "code_match": "4/10"
+    },
+    "2": {
+     "n": 9,
+     "mean_min_dist": 8.61,
+     "min_dist": 7.66,
+     "code_match": "1/9"
+    }
+   },
+   "cat_dist": {
+    "D448->D28": 2.13,
+    "R450->I30": 4.17,
+    "E488->K70": 9.11,
+    "D492->D74": 2.08,
+    "G562->D139": 11.44,
+    "N569->R146": 7.28,
+    "R573->R150": 5.55,
+    "K608->K189": 9.56
+   },
+   "token_counts": {
+    "A": 752,
+    "B": 31,
+    "C": 1,
+    "D": 1,
+    "E": 11
+   },
+   "atom_counts": {
+    "A": 6080,
+    "B": 31,
+    "C": 1,
+    "D": 1,
+    "E": 231
+   }
+  }
+ ],
+ "extras": {
+  "pred_m0": {
+   "nt_contacts": [
+    [
+     266,
+     291,
+     294,
+     295,
+     323
+    ],
+    [
+     298,
+     323,
+     326,
+     327,
+     355
+    ],
+    [
+     298,
+     330,
+     355,
+     358,
+     359,
+     362,
+     387
+    ],
+    [
+     362,
+     387,
+     390,
+     391,
+     419
+    ],
+    [
+     394,
+     419,
+     451,
+     455
+    ],
+    [
+     458,
+     483,
+     486,
+     487,
+     513,
+     515
+    ],
+    [
+     458,
+     487,
+     514,
+     515,
+     518,
+     519,
+     545,
+     547
+    ],
+    [
+     522,
+     547,
+     550,
+     551,
+     577,
+     579
+    ],
+    [
+     547,
+     554,
+     579,
+     582,
+     583,
+     586,
+     609,
+     611
+    ],
+    [
+     579,
+     582,
+     586,
+     611,
+     614,
+     615
+    ],
+    []
+   ],
+   "base_contact_res": [
+    [
+     291
+    ],
+    [
+     323,
+     355
+    ],
+    [
+     355,
+     387
+    ],
+    [
+     387
+    ],
+    [
+     419,
+     451,
+     455
+    ],
+    [
+     483,
+     513,
+     515
+    ],
+    [
+     515,
+     518,
+     545,
+     547
+    ],
+    [
+     547,
+     550,
+     577,
+     579
+    ],
+    [
+     579,
+     582,
+     609,
+     611
+    ],
+    [
+     611
+    ],
+    []
+   ],
+   "base_hb": [
+    {
+     "nt": 5,
+     "base": "A",
+     "b_atom": "N3",
+     "res": 455,
+     "aa": "ARG",
+     "p_atom": "NH2",
+     "dist": 3.41
+    },
+    {
+     "nt": 8,
+     "base": "A",
+     "b_atom": "N1",
+     "res": 550,
+     "aa": "ASN",
+     "p_atom": "ND2",
+     "dist": 2.87
+    },
+    {
+     "nt": 8,
+     "base": "A",
+     "b_atom": "N3",
+     "res": 550,
+     "aa": "ASN",
+     "p_atom": "ND2",
+     "dist": 3.15
+    },
+    {
+     "nt": 9,
+     "base": "A",
+     "b_atom": "N1",
+     "res": 582,
+     "aa": "ASN",
+     "p_atom": "ND2",
+     "dist": 2.8
+    },
+    {
+     "nt": 9,
+     "base": "A",
+     "b_atom": "N3",
+     "res": 582,
+     "aa": "ASN",
+     "p_atom": "ND2",
+     "dist": 3.1
+    }
+   ],
+   "contact_res": [
+    266,
+    291,
+    294,
+    295,
+    298,
+    323,
+    326,
+    327,
+    330,
+    355,
+    358,
+    359,
+    362,
+    387,
+    390,
+    391,
+    394,
+    419,
+    451,
+    455,
+    458,
+    483,
+    486,
+    487,
+    513,
+    514,
+    515,
+    518,
+    519,
+    522,
+    545,
+    547,
+    550,
+    551,
+    554,
+    577,
+    579,
+    582,
+    583,
+    586,
+    609,
+    611,
+    614,
+    615
+   ]
+  },
+  "pred_m1": {
+   "nt_contacts": [
+    [
+     291,
+     294,
+     295,
+     323
+    ],
+    [
+     298,
+     323,
+     326,
+     327,
+     355
+    ],
+    [
+     298,
+     330,
+     355,
+     358,
+     359,
+     362,
+     387
+    ],
+    [
+     362,
+     387,
+     390,
+     391,
+     419
+    ],
+    [
+     394,
+     419,
+     423,
+     449,
+     451,
+     455
+    ],
+    [
+     458,
+     483,
+     487,
+     515
+    ],
+    [
+     458,
+     487,
+     515,
+     518,
+     519,
+     545,
+     547
+    ],
+    [
+     522,
+     547,
+     550,
+     551,
+     577,
+     579
+    ],
+    [
+     547,
+     579,
+     582,
+     583,
+     586,
+     609,
+     611
+    ],
+    [
+     579,
+     582,
+     586,
+     611,
+     614,
+     615
+    ],
+    [
+     611
+    ]
+   ],
+   "base_contact_res": [
+    [
+     291
+    ],
+    [
+     355
+    ],
+    [
+     355
+    ],
+    [
+     419
+    ],
+    [
+     419,
+     449,
+     451,
+     455
+    ],
+    [
+     483,
+     515
+    ],
+    [
+     515,
+     518,
+     545,
+     547
+    ],
+    [
+     547,
+     550,
+     577,
+     579
+    ],
+    [
+     579,
+     582,
+     609,
+     611
+    ],
+    [
+     611
+    ],
+    []
+   ],
+   "base_hb": [
+    {
+     "nt": 8,
+     "base": "A",
+     "b_atom": "N1",
+     "res": 550,
+     "aa": "ASN",
+     "p_atom": "ND2",
+     "dist": 2.84
+    },
+    {
+     "nt": 8,
+     "base": "A",
+     "b_atom": "N1",
+     "res": 577,
+     "aa": "ASP",
+     "p_atom": "OD2",
+     "dist": 3.4
+    },
+    {
+     "nt": 8,
+     "base": "A",
+     "b_atom": "N3",
+     "res": 550,
+     "aa": "ASN",
+     "p_atom": "ND2",
+     "dist": 2.99
+    },
+    {
+     "nt": 9,
+     "base": "A",
+     "b_atom": "N1",
+     "res": 582,
+     "aa": "ASN",
+     "p_atom": "ND2",
+     "dist": 2.76
+    },
+    {
+     "nt": 9,
+     "base": "A",
+     "b_atom": "N1",
+     "res": 609,
+     "aa": "ASN",
+     "p_atom": "ND2",
+     "dist": 3.36
+    },
+    {
+     "nt": 9,
+     "base": "A",
+     "b_atom": "N3",
+     "res": 582,
+     "aa": "ASN",
+     "p_atom": "ND2",
+     "dist": 2.79
+    }
+   ],
+   "contact_res": [
+    291,
+    294,
+    295,
+    298,
+    323,
+    326,
+    327,
+    330,
+    355,
+    358,
+    359,
+    362,
+    387,
+    390,
+    391,
+    394,
+    419,
+    423,
+    449,
+    451,
+    455,
+    458,
+    483,
+    487,
+    515,
+    518,
+    519,
+    522,
+    545,
+    547,
+    550,
+    551,
+    577,
+    579,
+    582,
+    583,
+    586,
+    609,
+    611,
+    614,
+    615
+   ]
+  },
+  "pred_m2": {
+   "nt_contacts": [
+    [
+     291,
+     294,
+     295,
+     298,
+     323
+    ],
+    [
+     298,
+     323,
+     326,
+     327,
+     355
+    ],
+    [
+     298,
+     330,
+     355,
+     358,
+     359,
+     362,
+     387
+    ],
+    [
+     362,
+     387,
+     390,
+     391,
+     394,
+     419
+    ],
+    [
+     394,
+     419,
+     423,
+     451,
+     455
+    ],
+    [
+     455,
+     458,
+     483,
+     487,
+     513,
+     515
+    ],
+    [
+     458,
+     487,
+     515,
+     518,
+     519,
+     522,
+     547
+    ],
+    [
+     522,
+     547,
+     550,
+     551,
+     577,
+     579
+    ],
+    [
+     547,
+     554,
+     579,
+     582,
+     583,
+     586,
+     609,
+     611
+    ],
+    [
+     579,
+     582,
+     586,
+     610,
+     611,
+     614,
+     615
+    ],
+    [
+     611,
+     614
+    ]
+   ],
+   "base_contact_res": [
+    [
+     291
+    ],
+    [
+     323,
+     355
+    ],
+    [
+     355
+    ],
+    [
+     419
+    ],
+    [
+     419,
+     451
+    ],
+    [
+     483,
+     515
+    ],
+    [
+     515,
+     518,
+     547
+    ],
+    [
+     547,
+     550,
+     577,
+     579
+    ],
+    [
+     579,
+     582,
+     609,
+     611
+    ],
+    [
+     611
+    ],
+    [
+     611
+    ]
+   ],
+   "base_hb": [
+    {
+     "nt": 8,
+     "base": "A",
+     "b_atom": "N1",
+     "res": 550,
+     "aa": "ASN",
+     "p_atom": "ND2",
+     "dist": 3.13
+    },
+    {
+     "nt": 8,
+     "base": "A",
+     "b_atom": "N3",
+     "res": 550,
+     "aa": "ASN",
+     "p_atom": "ND2",
+     "dist": 3.23
+    },
+    {
+     "nt": 9,
+     "base": "A",
+     "b_atom": "N1",
+     "res": 582,
+     "aa": "ASN",
+     "p_atom": "ND2",
+     "dist": 3.15
+    },
+    {
+     "nt": 9,
+     "base": "A",
+     "b_atom": "N1",
+     "res": 609,
+     "aa": "ASN",
+     "p_atom": "ND2",
+     "dist": 3.32
+    },
+    {
+     "nt": 9,
+     "base": "A",
+     "b_atom": "N3",
+     "res": 582,
+     "aa": "ASN",
+     "p_atom": "ND2",
+     "dist": 2.48
+    }
+   ],
+   "contact_res": [
+    291,
+    294,
+    295,
+    298,
+    323,
+    326,
+    327,
+    330,
+    355,
+    358,
+    359,
+    362,
+    387,
+    390,
+    391,
+    394,
+    419,
+    423,
+    451,
+    455,
+    458,
+    483,
+    487,
+    513,
+    515,
+    518,
+    519,
+    522,
+    547,
+    550,
+    551,
+    554,
+    577,
+    579,
+    582,
+    583,
+    586,
+    609,
+    610,
+    611,
+    614,
+    615
+   ]
+  },
+  "pred_m3": {
+   "nt_contacts": [
+    [
+     266,
+     290,
+     291,
+     294,
+     295,
+     323
+    ],
+    [
+     298,
+     323,
+     326,
+     327,
+     355
+    ],
+    [
+     298,
+     330,
+     355,
+     358,
+     359,
+     362,
+     387
+    ],
+    [
+     387,
+     390,
+     391,
+     394,
+     417,
+     419
+    ],
+    [
+     394,
+     419,
+     423,
+     451,
+     455
+    ],
+    [
+     394,
+     451,
+     454,
+     455,
+     458,
+     481,
+     483,
+     487
+    ],
+    [
+     458,
+     483,
+     487,
+     515,
+     519
+    ],
+    [
+     522,
+     546,
+     547,
+     550,
+     551,
+     577
+    ],
+    [
+     522,
+     547,
+     554,
+     578,
+     579,
+     582,
+     583,
+     586
+    ],
+    [
+     554,
+     579,
+     582,
+     586,
+     611,
+     615
+    ],
+    [
+     611
+    ]
+   ],
+   "base_contact_res": [
+    [
+     291,
+     323
+    ],
+    [
+     323,
+     355
+    ],
+    [
+     355
+    ],
+    [
+     387,
+     419
+    ],
+    [
+     419,
+     451
+    ],
+    [
+     451,
+     483
+    ],
+    [
+     483,
+     515
+    ],
+    [
+     547,
+     550,
+     577
+    ],
+    [
+     579,
+     582
+    ],
+    [
+     611
+    ],
+    [
+     611
+    ]
+   ],
+   "base_hb": [
+    {
+     "nt": 8,
+     "base": "A",
+     "b_atom": "N1",
+     "res": 550,
+     "aa": "ASN",
+     "p_atom": "ND2",
+     "dist": 3.08
+    },
+    {
+     "nt": 8,
+     "base": "A",
+     "b_atom": "N3",
+     "res": 547,
+     "aa": "VAL",
+     "p_atom": "O",
+     "dist": 3.05
+    },
+    {
+     "nt": 9,
+     "base": "A",
+     "b_atom": "N1",
+     "res": 582,
+     "aa": "ASN",
+     "p_atom": "ND2",
+     "dist": 3.07
+    }
+   ],
+   "contact_res": [
+    266,
+    290,
+    291,
+    294,
+    295,
+    298,
+    323,
+    326,
+    327,
+    330,
+    355,
+    358,
+    359,
+    362,
+    387,
+    390,
+    391,
+    394,
+    417,
+    419,
+    423,
+    451,
+    454,
+    455,
+    458,
+    481,
+    483,
+    487,
+    515,
+    519,
+    522,
+    546,
+    547,
+    550,
+    551,
+    554,
+    577,
+    578,
+    579,
+    582,
+    583,
+    586,
+    611,
+    615
+   ]
+  },
+  "pred_m4": {
+   "nt_contacts": [
+    [
+     266,
+     291,
+     294,
+     295,
+     323
+    ],
+    [
+     298,
+     323,
+     326,
+     327,
+     355
+    ],
+    [
+     298,
+     330,
+     355,
+     358,
+     359,
+     362,
+     387
+    ],
+    [
+     387,
+     390,
+     391,
+     394,
+     419,
+     423
+    ],
+    [
+     419
+    ],
+    [
+     451,
+     455,
+     481,
+     483
+    ],
+    [
+     455,
+     458,
+     483,
+     487,
+     515
+    ],
+    [
+     458,
+     487,
+     514,
+     515,
+     518,
+     519,
+     522,
+     545,
+     547
+    ],
+    [
+     515,
+     522,
+     547,
+     550,
+     551,
+     577,
+     579
+    ],
+    [
+     550,
+     579,
+     582,
+     586,
+     611
+    ],
+    [
+     586,
+     611
+    ]
+   ],
+   "base_contact_res": [
+    [
+     291
+    ],
+    [
+     355
+    ],
+    [
+     355
+    ],
+    [
+     387,
+     419
+    ],
+    [
+     419
+    ],
+    [
+     451,
+     481,
+     483
+    ],
+    [
+     483,
+     515
+    ],
+    [
+     515,
+     518,
+     545,
+     547
+    ],
+    [
+     550,
+     577,
+     579
+    ],
+    [
+     579,
+     611
+    ],
+    [
+     611
+    ]
+   ],
+   "base_hb": [
+    {
+     "nt": 6,
+     "base": "A",
+     "b_atom": "N6",
+     "res": 481,
+     "aa": "ASN",
+     "p_atom": "ND2",
+     "dist": 2.91
+    },
+    {
+     "nt": 8,
+     "base": "A",
+     "b_atom": "N1",
+     "res": 545,
+     "aa": "ASN",
+     "p_atom": "ND2",
+     "dist": 3.3
+    },
+    {
+     "nt": 9,
+     "base": "A",
+     "b_atom": "N1",
+     "res": 550,
+     "aa": "ASN",
+     "p_atom": "ND2",
+     "dist": 2.88
+    },
+    {
+     "nt": 9,
+     "base": "A",
+     "b_atom": "N3",
+     "res": 550,
+     "aa": "ASN",
+     "p_atom": "ND2",
+     "dist": 3.01
+    }
+   ],
+   "contact_res": [
+    266,
+    291,
+    294,
+    295,
+    298,
+    323,
+    326,
+    327,
+    330,
+    355,
+    358,
+    359,
+    362,
+    387,
+    390,
+    391,
+    394,
+    419,
+    423,
+    451,
+    455,
+    458,
+    481,
+    483,
+    487,
+    514,
+    515,
+    518,
+    519,
+    522,
+    545,
+    547,
+    550,
+    551,
+    577,
+    579,
+    582,
+    586,
+    611
+   ]
+  },
+  "shuf_m0": {
+   "nt_contacts": [
+    [
+     259,
+     291
+    ],
+    [
+     291,
+     295
+    ],
+    [
+     291,
+     323,
+     324,
+     327
+    ],
+    [
+     298,
+     323,
+     330,
+     355,
+     359
+    ],
+    [
+     298,
+     330,
+     355,
+     362,
+     387,
+     391
+    ],
+    [
+     394,
+     419,
+     422,
+     423,
+     451,
+     455
+    ],
+    [
+     394,
+     419,
+     423,
+     455
+    ],
+    [
+     451,
+     454,
+     458,
+     483,
+     487
+    ],
+    [
+     458,
+     483,
+     487,
+     514,
+     515,
+     518,
+     519,
+     522,
+     545,
+     547
+    ],
+    [
+     514,
+     515,
+     518,
+     522,
+     547,
+     550,
+     551,
+     579
+    ],
+    [
+     547,
+     579,
+     582,
+     583,
+     586,
+     611
+    ]
+   ],
+   "base_contact_res": [
+    [
+     291
+    ],
+    [
+     291
+    ],
+    [
+     323
+    ],
+    [
+     355
+    ],
+    [
+     387
+    ],
+    [
+     419,
+     451
+    ],
+    [],
+    [
+     451,
+     454,
+     483
+    ],
+    [
+     514,
+     515,
+     518,
+     545,
+     547
+    ],
+    [
+     547,
+     550,
+     579
+    ],
+    [
+     579,
+     611
+    ]
+   ],
+   "base_hb": [
+    {
+     "nt": 9,
+     "base": "A",
+     "b_atom": "N6",
+     "res": 545,
+     "aa": "ASN",
+     "p_atom": "ND2",
+     "dist": 3.34
+    },
+    {
+     "nt": 9,
+     "base": "A",
+     "b_atom": "N1",
+     "res": 545,
+     "aa": "ASN",
+     "p_atom": "ND2",
+     "dist": 2.98
+    }
+   ],
+   "contact_res": [
+    259,
+    291,
+    295,
+    298,
+    323,
+    324,
+    327,
+    330,
+    355,
+    359,
+    362,
+    387,
+    391,
+    394,
+    419,
+    422,
+    423,
+    451,
+    454,
+    455,
+    458,
+    483,
+    487,
+    514,
+    515,
+    518,
+    519,
+    522,
+    545,
+    547,
+    550,
+    551,
+    579,
+    582,
+    583,
+    586,
+    611
+   ]
+  },
+  "shuf_m1": {
+   "nt_contacts": [
+    [
+     291
+    ],
+    [
+     291,
+     294,
+     321,
+     323
+    ],
+    [
+     291,
+     294,
+     298,
+     323,
+     326,
+     327,
+     355
+    ],
+    [
+     298,
+     330,
+     355,
+     359,
+     362,
+     387
+    ],
+    [
+     355,
+     358,
+     362,
+     387
+    ],
+    [
+     394,
+     419,
+     423,
+     449,
+     451,
+     455
+    ],
+    [
+     394,
+     419,
+     423,
+     455
+    ],
+    [
+     458,
+     483,
+     487,
+     515
+    ],
+    [
+     458,
+     483,
+     487,
+     515,
+     518,
+     519,
+     522,
+     545,
+     547
+    ],
+    [
+     515,
+     518,
+     522,
+     547,
+     550,
+     551,
+     579
+    ],
+    [
+     547,
+     579,
+     582,
+     583,
+     586,
+     611,
+     615
+    ]
+   ],
+   "base_contact_res": [
+    [
+     291
+    ],
+    [
+     291,
+     294,
+     321,
+     323
+    ],
+    [
+     355
+    ],
+    [
+     355,
+     358,
+     387
+    ],
+    [
+     387
+    ],
+    [
+     419,
+     451
+    ],
+    [],
+    [
+     483,
+     515
+    ],
+    [
+     515,
+     518,
+     545,
+     547
+    ],
+    [
+     547,
+     550,
+     579
+    ],
+    [
+     579,
+     582,
+     611
+    ]
+   ],
+   "base_hb": [
+    {
+     "nt": 2,
+     "base": "A",
+     "b_atom": "N1",
+     "res": 321,
+     "aa": "ASN",
+     "p_atom": "ND2",
+     "dist": 3.34
+    },
+    {
+     "nt": 9,
+     "base": "A",
+     "b_atom": "N1",
+     "res": 545,
+     "aa": "ASN",
+     "p_atom": "ND2",
+     "dist": 2.9
+    }
+   ],
+   "contact_res": [
+    291,
+    294,
+    298,
+    321,
+    323,
+    326,
+    327,
+    330,
+    355,
+    358,
+    359,
+    362,
+    387,
+    394,
+    419,
+    423,
+    449,
+    451,
+    455,
+    458,
+    483,
+    487,
+    515,
+    518,
+    519,
+    522,
+    545,
+    547,
+    550,
+    551,
+    579,
+    582,
+    583,
+    586,
+    611,
+    615
+   ]
+  },
+  "shuf_m2": {
+   "nt_contacts": [
+    [
+     262,
+     289,
+     291
+    ],
+    [
+     262,
+     291,
+     294,
+     295,
+     321,
+     323
+    ],
+    [
+     291,
+     294,
+     298,
+     323,
+     326,
+     327
+    ],
+    [
+     298,
+     330,
+     355,
+     358,
+     359,
+     362,
+     385,
+     387
+    ],
+    [
+     330,
+     355,
+     358,
+     362,
+     387,
+     391
+    ],
+    [
+     394,
+     419,
+     423,
+     455
+    ],
+    [
+     394,
+     419,
+     423,
+     451,
+     455
+    ],
+    [
+     426,
+     458,
+     483,
+     487,
+     515
+    ],
+    [
+     458,
+     483,
+     487,
+     514,
+     515,
+     518,
+     519,
+     522,
+     545,
+     547
+    ],
+    [
+     514,
+     515,
+     518,
+     522,
+     547,
+     550,
+     551,
+     579
+    ],
+    [
+     547,
+     579,
+     582,
+     583,
+     586,
+     611
+    ]
+   ],
+   "base_contact_res": [
+    [
+     262,
+     289,
+     291
+    ],
+    [
+     291,
+     294,
+     321,
+     323
+    ],
+    [
+     323
+    ],
+    [
+     355,
+     358,
+     385,
+     387
+    ],
+    [
+     387
+    ],
+    [
+     419
+    ],
+    [
+     451
+    ],
+    [
+     483,
+     515
+    ],
+    [
+     514,
+     515,
+     518,
+     545,
+     547
+    ],
+    [
+     547,
+     579
+    ],
+    [
+     579,
+     611
+    ]
+   ],
+   "base_hb": [
+    {
+     "nt": 1,
+     "base": "A",
+     "b_atom": "N1",
+     "res": 289,
+     "aa": "ASP",
+     "p_atom": "OD2",
+     "dist": 3.38
+    },
+    {
+     "nt": 9,
+     "base": "A",
+     "b_atom": "N1",
+     "res": 545,
+     "aa": "ASN",
+     "p_atom": "ND2",
+     "dist": 2.89
+    }
+   ],
+   "contact_res": [
+    262,
+    289,
+    291,
+    294,
+    295,
+    298,
+    321,
+    323,
+    326,
+    327,
+    330,
+    355,
+    358,
+    359,
+    362,
+    385,
+    387,
+    391,
+    394,
+    419,
+    423,
+    426,
+    451,
+    455,
+    458,
+    483,
+    487,
+    514,
+    515,
+    518,
+    519,
+    522,
+    545,
+    547,
+    550,
+    551,
+    579,
+    582,
+    583,
+    586,
+    611
+   ]
+  },
+  "shuf_m3": {
+   "nt_contacts": [
+    [
+     291,
+     295
+    ],
+    [
+     291,
+     294,
+     298,
+     321,
+     323
+    ],
+    [
+     291,
+     294,
+     298,
+     321,
+     323,
+     326,
+     327,
+     355
+    ],
+    [
+     330,
+     355,
+     358,
+     359,
+     362,
+     387
+    ],
+    [
+     330,
+     355,
+     358,
+     362,
+     385,
+     387,
+     390,
+     391
+    ],
+    [
+     394,
+     419,
+     423,
+     455
+    ],
+    [
+     394,
+     423,
+     455
+    ],
+    [
+     451,
+     454,
+     458,
+     483,
+     487
+    ],
+    [
+     458,
+     483,
+     514,
+     515,
+     518,
+     519,
+     522,
+     545,
+     547
+    ],
+    [
+     514,
+     515,
+     518,
+     522,
+     547,
+     550,
+     551,
+     579
+    ],
+    [
+     547,
+     579,
+     582,
+     583,
+     586,
+     611,
+     615
+    ]
+   ],
+   "base_contact_res": [
+    [
+     291
+    ],
+    [
+     291,
+     294,
+     321,
+     323
+    ],
+    [
+     355
+    ],
+    [
+     355,
+     358,
+     387
+    ],
+    [
+     387
+    ],
+    [
+     419
+    ],
+    [],
+    [
+     451,
+     454,
+     483
+    ],
+    [
+     514,
+     515,
+     518,
+     545,
+     547
+    ],
+    [
+     547,
+     550,
+     579
+    ],
+    [
+     579,
+     611
+    ]
+   ],
+   "base_hb": [
+    {
+     "nt": 2,
+     "base": "A",
+     "b_atom": "N3",
+     "res": 294,
+     "aa": "ASN",
+     "p_atom": "ND2",
+     "dist": 3.38
+    },
+    {
+     "nt": 9,
+     "base": "A",
+     "b_atom": "N6",
+     "res": 545,
+     "aa": "ASN",
+     "p_atom": "ND2",
+     "dist": 3.22
+    },
+    {
+     "nt": 9,
+     "base": "A",
+     "b_atom": "N1",
+     "res": 545,
+     "aa": "ASN",
+     "p_atom": "ND2",
+     "dist": 2.98
+    }
+   ],
+   "contact_res": [
+    291,
+    294,
+    295,
+    298,
+    321,
+    323,
+    326,
+    327,
+    330,
+    355,
+    358,
+    359,
+    362,
+    385,
+    387,
+    390,
+    391,
+    394,
+    419,
+    423,
+    451,
+    454,
+    455,
+    458,
+    483,
+    487,
+    514,
+    515,
+    518,
+    519,
+    522,
+    545,
+    547,
+    550,
+    551,
+    579,
+    582,
+    583,
+    586,
+    611,
+    615
+   ]
+  },
+  "shuf_m4": {
+   "nt_contacts": [
+    [
+     291,
+     294,
+     321,
+     323
+    ],
+    [
+     291,
+     294,
+     298,
+     323,
+     326,
+     327,
+     353,
+     355
+    ],
+    [
+     298,
+     323,
+     326,
+     353,
+     355,
+     358,
+     359,
+     362,
+     387
+    ],
+    [
+     355,
+     362,
+     387,
+     391,
+     417,
+     419
+    ],
+    [
+     387,
+     390,
+     394,
+     419,
+     423,
+     451,
+     455
+    ],
+    [
+     394,
+     419,
+     423,
+     451,
+     454,
+     455,
+     483
+    ],
+    [
+     426,
+     451,
+     458,
+     483,
+     487,
+     515
+    ],
+    [
+     458,
+     487,
+     514,
+     515,
+     518,
+     519,
+     522,
+     545,
+     547
+    ],
+    [
+     522,
+     547,
+     550,
+     551,
+     554,
+     577,
+     579,
+     583
+    ],
+    [
+     550,
+     554,
+     579,
+     582,
+     583,
+     586,
+     611,
+     615
+    ],
+    [
+     579,
+     586,
+     611,
+     614,
+     615
+    ]
+   ],
+   "base_contact_res": [
+    [
+     291,
+     294,
+     321,
+     323
+    ],
+    [
+     323,
+     326,
+     353,
+     355
+    ],
+    [
+     355
+    ],
+    [
+     387,
+     390,
+     417,
+     419
+    ],
+    [
+     419
+    ],
+    [
+     451,
+     483
+    ],
+    [
+     483,
+     515
+    ],
+    [
+     515,
+     518,
+     545,
+     547
+    ],
+    [
+     550,
+     577,
+     579
+    ],
+    [
+     579,
+     582,
+     611
+    ],
+    [
+     611
+    ]
+   ],
+   "base_hb": [
+    {
+     "nt": 1,
+     "base": "A",
+     "b_atom": "N3",
+     "res": 294,
+     "aa": "ASN",
+     "p_atom": "ND2",
+     "dist": 3.07
+    },
+    {
+     "nt": 2,
+     "base": "A",
+     "b_atom": "N1",
+     "res": 353,
+     "aa": "ASP",
+     "p_atom": "OD2",
+     "dist": 3.37
+    },
+    {
+     "nt": 2,
+     "base": "A",
+     "b_atom": "N3",
+     "res": 326,
+     "aa": "ASN",
+     "p_atom": "ND2",
+     "dist": 3.08
+    },
+    {
+     "nt": 8,
+     "base": "A",
+     "b_atom": "N1",
+     "res": 545,
+     "aa": "ASN",
+     "p_atom": "OD1",
+     "dist": 3.48
+    },
+    {
+     "nt": 8,
+     "base": "A",
+     "b_atom": "N1",
+     "res": 545,
+     "aa": "ASN",
+     "p_atom": "ND2",
+     "dist": 3.33
+    },
+    {
+     "nt": 8,
+     "base": "A",
+     "b_atom": "N3",
+     "res": 518,
+     "aa": "THR",
+     "p_atom": "OG1",
+     "dist": 3.34
+    },
+    {
+     "nt": 9,
+     "base": "A",
+     "b_atom": "N1",
+     "res": 550,
+     "aa": "ASN",
+     "p_atom": "ND2",
+     "dist": 2.97
+    },
+    {
+     "nt": 9,
+     "base": "A",
+     "b_atom": "N1",
+     "res": 577,
+     "aa": "ASP",
+     "p_atom": "OD2",
+     "dist": 2.89
+    },
+    {
+     "nt": 9,
+     "base": "A",
+     "b_atom": "N3",
+     "res": 550,
+     "aa": "ASN",
+     "p_atom": "ND2",
+     "dist": 2.34
+    }
+   ],
+   "contact_res": [
+    291,
+    294,
+    298,
+    321,
+    323,
+    326,
+    327,
+    353,
+    355,
+    358,
+    359,
+    362,
+    387,
+    390,
+    391,
+    394,
+    417,
+    419,
+    423,
+    426,
+    451,
+    454,
+    455,
+    458,
+    483,
+    487,
+    514,
+    515,
+    518,
+    519,
+    522,
+    545,
+    547,
+    550,
+    551,
+    554,
+    577,
+    579,
+    582,
+    583,
+    586,
+    611,
+    614,
+    615
+   ]
+  }
+ }
+}

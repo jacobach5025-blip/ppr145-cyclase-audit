@@ -1,0 +1,1201 @@
+{
+ "update": "2026-12-27 16:45 KST",
+ "note": "Phase 1 (2026-12-27 15:02 KST) 결과를 패키지 results/ JSON에서 재정리한 헤드라인. 원자료(data/)는 재배포하지 않는다.",
+ "tm_align": {
+  "A0A7W1BZL2": {
+   "region": [
+    10,
+    215
+   ],
+   "n": 206,
+   "vs": {
+    "2W01_A_Cya2_GC": {
+     "tm_norm_candidate": 0.759,
+     "tm_norm_reference": 0.776,
+     "rmsd": 2.64,
+     "aligned_cols": 184,
+     "role": "2W01 Cya2 — class III guanylate cyclase (positive fold reference)"
+    },
+    "1WC1_A_CyaC_AC": {
+     "tm_norm_candidate": 0.724,
+     "tm_norm_reference": 0.756,
+     "rmsd": 2.98,
+     "aligned_cols": 181,
+     "role": "1WC1 CyaC — class III adenylyl cyclase"
+    },
+    "1CUL_A_AC_C1": {
+     "tm_norm_candidate": 0.718,
+     "tm_norm_reference": 0.774,
+     "rmsd": 2.82,
+     "aligned_cols": 177,
+     "role": "1CUL C1 — class III adenylyl cyclase (C1)"
+    },
+    "1CUL_B_AC_C2": {
+     "tm_norm_candidate": 0.704,
+     "tm_norm_reference": 0.754,
+     "rmsd": 2.83,
+     "aligned_cols": 177,
+     "role": "1CUL C2 — class III adenylyl cyclase (C2)"
+    },
+    "9ARD_A_PycC": {
+     "tm_norm_candidate": 0.268,
+     "tm_norm_reference": 0.373,
+     "rmsd": 4.16,
+     "aligned_cols": 78,
+     "role": "9ARD PycC fragment (132 aa, partial)"
+    },
+    "7R65_A_cUMP_synthase": {
+     "tm_norm_candidate": 0.667,
+     "tm_norm_reference": 0.621,
+     "rmsd": 3.43,
+     "aligned_cols": 180,
+     "role": "7R65 cUMP synthase (PycC-family)"
+    },
+    "3IGN_A_GGDEF": {
+     "tm_norm_candidate": 0.489,
+     "tm_norm_reference": 0.6,
+     "rmsd": 3.07,
+     "aligned_cols": 126,
+     "role": "3IGN GGDEF diguanylate cyclase (negative control fold)"
+    },
+    "6KBD_A_Cas10_Csm1": {
+     "tm_norm_candidate": 0.499,
+     "tm_norm_reference": 0.193,
+     "rmsd": 3.74,
+     "aligned_cols": 137,
+     "role": "6KBD Cas10/Csm1 (negative control fold)"
+    }
+   }
+  },
+  "A0A398DD84": {
+   "region": [
+    1,
+    261
+   ],
+   "n": 261,
+   "vs": {
+    "2W01_A_Cya2_GC": {
+     "tm_norm_candidate": 0.609,
+     "tm_norm_reference": 0.768,
+     "rmsd": 3.06,
+     "aligned_cols": 187,
+     "role": "2W01 Cya2 — class III guanylate cyclase (positive fold reference)"
+    },
+    "1WC1_A_CyaC_AC": {
+     "tm_norm_candidate": 0.57,
+     "tm_norm_reference": 0.734,
+     "rmsd": 2.93,
+     "aligned_cols": 174,
+     "role": "1WC1 CyaC — class III adenylyl cyclase"
+    },
+    "1CUL_A_AC_C1": {
+     "tm_norm_candidate": 0.575,
+     "tm_norm_reference": 0.767,
+     "rmsd": 2.68,
+     "aligned_cols": 172,
+     "role": "1CUL C1 — class III adenylyl cyclase (C1)"
+    },
+    "1CUL_B_AC_C2": {
+     "tm_norm_candidate": 0.556,
+     "tm_norm_reference": 0.734,
+     "rmsd": 2.72,
+     "aligned_cols": 169,
+     "role": "1CUL C2 — class III adenylyl cyclase (C2)"
+    },
+    "9ARD_A_PycC": {
+     "tm_norm_candidate": 0.211,
+     "tm_norm_reference": 0.358,
+     "rmsd": 4.2,
+     "aligned_cols": 74,
+     "role": "9ARD PycC fragment (132 aa, partial)"
+    },
+    "7R65_A_cUMP_synthase": {
+     "tm_norm_candidate": 0.558,
+     "tm_norm_reference": 0.634,
+     "rmsd": 3.05,
+     "aligned_cols": 176,
+     "role": "7R65 cUMP synthase (PycC-family)"
+    },
+    "3IGN_A_GGDEF": {
+     "tm_norm_candidate": 0.401,
+     "tm_norm_reference": 0.608,
+     "rmsd": 2.85,
+     "aligned_cols": 123,
+     "role": "3IGN GGDEF diguanylate cyclase (negative control fold)"
+    },
+    "6KBD_A_Cas10_Csm1": {
+     "tm_norm_candidate": 0.427,
+     "tm_norm_reference": 0.2,
+     "rmsd": 3.67,
+     "aligned_cols": 141,
+     "role": "6KBD Cas10/Csm1 (negative control fold)"
+    }
+   }
+  },
+  "A0A7G9Z1B8": {
+   "region": [
+    1,
+    262
+   ],
+   "n": 262,
+   "vs": {
+    "2W01_A_Cya2_GC": {
+     "tm_norm_candidate": 0.629,
+     "tm_norm_reference": 0.795,
+     "rmsd": 3.01,
+     "aligned_cols": 193,
+     "role": "2W01 Cya2 — class III guanylate cyclase (positive fold reference)"
+    },
+    "1WC1_A_CyaC_AC": {
+     "tm_norm_candidate": 0.6,
+     "tm_norm_reference": 0.777,
+     "rmsd": 2.81,
+     "aligned_cols": 182,
+     "role": "1WC1 CyaC — class III adenylyl cyclase"
+    },
+    "1CUL_A_AC_C1": {
+     "tm_norm_candidate": 0.594,
+     "tm_norm_reference": 0.795,
+     "rmsd": 2.74,
+     "aligned_cols": 179,
+     "role": "1CUL C1 — class III adenylyl cyclase (C1)"
+    },
+    "1CUL_B_AC_C2": {
+     "tm_norm_candidate": 0.589,
+     "tm_norm_reference": 0.782,
+     "rmsd": 2.68,
+     "aligned_cols": 178,
+     "role": "1CUL C2 — class III adenylyl cyclase (C2)"
+    },
+    "9ARD_A_PycC": {
+     "tm_norm_candidate": 0.215,
+     "tm_norm_reference": 0.358,
+     "rmsd": 4.11,
+     "aligned_cols": 77,
+     "role": "9ARD PycC fragment (132 aa, partial)"
+    },
+    "7R65_A_cUMP_synthase": {
+     "tm_norm_candidate": 0.561,
+     "tm_norm_reference": 0.638,
+     "rmsd": 3.58,
+     "aligned_cols": 184,
+     "role": "7R65 cUMP synthase (PycC-family)"
+    },
+    "3IGN_A_GGDEF": {
+     "tm_norm_candidate": 0.412,
+     "tm_norm_reference": 0.628,
+     "rmsd": 3.09,
+     "aligned_cols": 128,
+     "role": "3IGN GGDEF diguanylate cyclase (negative control fold)"
+    },
+    "6KBD_A_Cas10_Csm1": {
+     "tm_norm_candidate": 0.425,
+     "tm_norm_reference": 0.202,
+     "rmsd": 3.71,
+     "aligned_cols": 144,
+     "role": "6KBD Cas10/Csm1 (negative control fold)"
+    }
+   }
+  },
+  "A0A8B3S473": {
+   "region": [
+    1,
+    264
+   ],
+   "n": 264,
+   "vs": {
+    "2W01_A_Cya2_GC": {
+     "tm_norm_candidate": 0.604,
+     "tm_norm_reference": 0.769,
+     "rmsd": 2.9,
+     "aligned_cols": 186,
+     "role": "2W01 Cya2 — class III guanylate cyclase (positive fold reference)"
+    },
+    "1WC1_A_CyaC_AC": {
+     "tm_norm_candidate": 0.574,
+     "tm_norm_reference": 0.747,
+     "rmsd": 2.89,
+     "aligned_cols": 177,
+     "role": "1WC1 CyaC — class III adenylyl cyclase"
+    },
+    "1CUL_A_AC_C1": {
+     "tm_norm_candidate": 0.57,
+     "tm_norm_reference": 0.768,
+     "rmsd": 2.45,
+     "aligned_cols": 171,
+     "role": "1CUL C1 — class III adenylyl cyclase (C1)"
+    },
+    "1CUL_B_AC_C2": {
+     "tm_norm_candidate": 0.564,
+     "tm_norm_reference": 0.753,
+     "rmsd": 2.62,
+     "aligned_cols": 172,
+     "role": "1CUL C2 — class III adenylyl cyclase (C2)"
+    },
+    "9ARD_A_PycC": {
+     "tm_norm_candidate": 0.225,
+     "tm_norm_reference": 0.386,
+     "rmsd": 4.04,
+     "aligned_cols": 78,
+     "role": "9ARD PycC fragment (132 aa, partial)"
+    },
+    "7R65_A_cUMP_synthase": {
+     "tm_norm_candidate": 0.536,
+     "tm_norm_reference": 0.613,
+     "rmsd": 3.3,
+     "aligned_cols": 174,
+     "role": "7R65 cUMP synthase (PycC-family)"
+    },
+    "3IGN_A_GGDEF": {
+     "tm_norm_candidate": 0.39,
+     "tm_norm_reference": 0.596,
+     "rmsd": 2.99,
+     "aligned_cols": 122,
+     "role": "3IGN GGDEF diguanylate cyclase (negative control fold)"
+    },
+    "6KBD_A_Cas10_Csm1": {
+     "tm_norm_candidate": 0.414,
+     "tm_norm_reference": 0.196,
+     "rmsd": 3.43,
+     "aligned_cols": 137,
+     "role": "6KBD Cas10/Csm1 (negative control fold)"
+    }
+   }
+  }
+ },
+ "afdb_plddt": {
+  "A0A7W1BZL2": {
+   "all": {
+    "n": 446,
+    "mean": 88.17,
+    "median": 92.44,
+    "frac_ge70": 0.908,
+    "frac_ge90": 0.666
+   },
+   "cyclase_Nterm": {
+    "n": 293,
+    "mean": 86.3,
+    "median": 91.5,
+    "frac_ge70": 0.894,
+    "frac_ge90": 0.597
+   },
+   "rest_after_cyclase": {
+    "n": 153,
+    "mean": 91.74,
+    "median": 94.81,
+    "frac_ge70": 0.935,
+    "frac_ge90": 0.797
+   },
+   "claim_10_215": {
+    "n": 206,
+    "mean": 86.14,
+    "median": 90.38,
+    "frac_ge70": 0.898,
+    "frac_ge90": 0.519
+   }
+  },
+  "A0A398DD84": {
+   "all": {
+    "n": 818,
+    "mean": 82.31,
+    "median": 86.12,
+    "frac_ge70": 0.878,
+    "frac_ge90": 0.287
+   },
+   "cyclase_Nterm": {
+    "n": 261,
+    "mean": 75.13,
+    "median": 81.38,
+    "frac_ge70": 0.72,
+    "frac_ge90": 0.123
+   },
+   "rest_after_cyclase": {
+    "n": 557,
+    "mean": 85.68,
+    "median": 87.56,
+    "frac_ge70": 0.952,
+    "frac_ge90": 0.364
+   }
+  },
+  "A0A7G9Z1B8": {
+   "all": {
+    "n": 752,
+    "mean": 87.53,
+    "median": 91.12,
+    "frac_ge70": 0.944,
+    "frac_ge90": 0.56
+   },
+   "cyclase_Nterm": {
+    "n": 262,
+    "mean": 80.9,
+    "median": 85.75,
+    "frac_ge70": 0.851,
+    "frac_ge90": 0.21
+   },
+   "rest_after_cyclase": {
+    "n": 490,
+    "mean": 91.07,
+    "median": 92.69,
+    "frac_ge70": 0.994,
+    "frac_ge90": 0.747
+   }
+  },
+  "A0A8B3S473": {
+   "all": {
+    "n": 492,
+    "mean": 87.16,
+    "median": 91.91,
+    "frac_ge70": 0.902,
+    "frac_ge90": 0.596
+   },
+   "cyclase_Nterm": {
+    "n": 264,
+    "mean": 81.21,
+    "median": 86.06,
+    "frac_ge70": 0.826,
+    "frac_ge90": 0.33
+   },
+   "rest_after_cyclase": {
+    "n": 228,
+    "mean": 94.05,
+    "median": 95.38,
+    "frac_ge70": 0.991,
+    "frac_ge90": 0.904
+   }
+  }
+ },
+ "ppr_code": {
+  "UPI001F2585DF": {
+   "n_repeats": 11,
+   "ndst_code_residues": 22,
+   "n_code_residues": 22,
+   "noncanonical": [],
+   "noncanonical_ndst_only": [],
+   "array_span": [
+    270,
+    617
+   ],
+   "background_NDST_frac_in_array": 0.31,
+   "expected_by_chance_all_ndst": 0.0,
+   "pairs": [
+    "NN",
+    "SD",
+    "ND",
+    "NN",
+    "SN",
+    "NN",
+    "ND",
+    "SD",
+    "SN",
+    "NN",
+    "SD"
+   ],
+   "code_string": "C/UGUC/UAC/UUGAC/UG",
+   "resnum_pairs": [
+    [
+     270,
+     297
+    ],
+    [
+     302,
+     329
+    ],
+    [
+     334,
+     361
+    ],
+    [
+     366,
+     393
+    ],
+    [
+     398,
+     425
+    ],
+    [
+     430,
+     457
+    ],
+    [
+     462,
+     489
+    ],
+    [
+     494,
+     521
+    ],
+    [
+     526,
+     553
+    ],
+    [
+     558,
+     585
+    ],
+    [
+     590,
+     617
+    ]
+   ]
+  },
+  "A0A7G9Z1B8": {
+   "n_repeats": 11,
+   "ndst_code_residues": 22,
+   "n_code_residues": 22,
+   "noncanonical": [],
+   "noncanonical_ndst_only": [],
+   "array_span": [
+    262,
+    609
+   ],
+   "background_NDST_frac_in_array": 0.261,
+   "expected_by_chance_all_ndst": 0.0,
+   "pairs": [
+    "ND",
+    "NN",
+    "ND",
+    "ND",
+    "TN",
+    "SN",
+    "TN",
+    "SN",
+    "TN",
+    "ND",
+    "NN"
+   ],
+   "code_string": "UC/UUUAAAAAUC/U",
+   "resnum_pairs": [
+    [
+     262,
+     289
+    ],
+    [
+     294,
+     321
+    ],
+    [
+     326,
+     353
+    ],
+    [
+     358,
+     385
+    ],
+    [
+     390,
+     417
+    ],
+    [
+     422,
+     449
+    ],
+    [
+     454,
+     481
+    ],
+    [
+     486,
+     513
+    ],
+    [
+     518,
+     545
+    ],
+    [
+     550,
+     577
+    ],
+    [
+     582,
+     609
+    ]
+   ]
+  },
+  "A0A398DD84": {
+   "n_repeats": 9,
+   "ndst_code_residues": 15,
+   "n_code_residues": 18,
+   "noncanonical": [
+    {
+     "repeat_index": 4,
+     "pos6_resnum": 356,
+     "pos6": "G",
+     "pos1p_resnum": 383,
+     "pos1p": "T",
+     "pair": "GT",
+     "code": "?"
+    },
+    {
+     "repeat_index": 5,
+     "pos6_resnum": 388,
+     "pos6": "A",
+     "pos1p_resnum": 415,
+     "pos1p": "P",
+     "pair": "AP",
+     "code": "?"
+    }
+   ],
+   "noncanonical_ndst_only": [
+    {
+     "repeat_index": 4,
+     "pos6_resnum": 356,
+     "pos6": "G",
+     "pos1p_resnum": 383,
+     "pos1p": "T",
+     "pair": "GT",
+     "code": "?"
+    }
+   ],
+   "array_span": [
+    260,
+    607
+   ],
+   "background_NDST_frac_in_array": 0.236,
+   "expected_by_chance_all_ndst": 0.0,
+   "pairs": [
+    "SN",
+    "SN",
+    "SN",
+    "GT",
+    "AP",
+    "SD",
+    "ND",
+    "NT",
+    "ND"
+   ],
+   "code_string": "AAA??GUCU",
+   "resnum_pairs": [
+    [
+     260,
+     287
+    ],
+    [
+     292,
+     319
+    ],
+    [
+     324,
+     351
+    ],
+    [
+     356,
+     383
+    ],
+    [
+     388,
+     415
+    ],
+    [
+     420,
+     447
+    ],
+    [
+     452,
+     479
+    ],
+    [
+     484,
+     511
+    ],
+    [
+     580,
+     607
+    ]
+   ]
+  },
+  "A0A7W1BZL2": {
+   "n_repeats": 4,
+   "ndst_code_residues": 8,
+   "n_code_residues": 8,
+   "noncanonical": [],
+   "noncanonical_ndst_only": [],
+   "array_span": [
+    300,
+    423
+   ],
+   "background_NDST_frac_in_array": 0.274,
+   "expected_by_chance_all_ndst": 0.0,
+   "pairs": [
+    "NN",
+    "SN",
+    "NN",
+    "SN"
+   ],
+   "code_string": "C/UAC/UA",
+   "resnum_pairs": [
+    [
+     300,
+     327
+    ],
+    [
+     332,
+     359
+    ],
+    [
+     364,
+     391
+    ],
+    [
+     396,
+     423
+    ]
+   ]
+  },
+  "A0A8B3S473": {
+   "n_repeats": 3,
+   "ndst_code_residues": 6,
+   "n_code_residues": 6,
+   "noncanonical": [],
+   "noncanonical_ndst_only": [],
+   "array_span": [
+    258,
+    349
+   ],
+   "background_NDST_frac_in_array": 0.261,
+   "expected_by_chance_all_ndst": 0.0003,
+   "pairs": [
+    "ND",
+    "SN",
+    "NN"
+   ],
+   "code_string": "UAC/U",
+   "resnum_pairs": [
+    [
+     258,
+     285
+    ],
+    [
+     290,
+     317
+    ],
+    [
+     322,
+     349
+    ]
+   ]
+  }
+ },
+ "hmm_pf00211_guanylate_cyc": {
+  "GA": [
+   21.9,
+   21.9
+  ],
+  "n_hits_included": 0,
+  "loose_all_hits": {
+   "A0A7G9Z1B8": {
+    "score": 2.33,
+    "evalue": 0.03565653135471731
+   },
+   "UPI001F2585DF": {
+    "score": 2.13,
+    "evalue": 0.040980313796488574
+   },
+   "A0A8B3S473": {
+    "score": 1.3,
+    "evalue": 0.07359695702115454
+   },
+   "A0A7W1BZL2": {
+    "score": -1.46,
+    "evalue": 0.5181956634043134
+   },
+   "A0A398DHC5": {
+    "score": -2.76,
+    "evalue": 1.296500821089253
+   }
+  }
+ },
+ "uniprot_inactive": {
+  "A0A7W1BZL2": {
+   "entryType": "Inactive",
+   "inactiveReason": {
+    "inactiveReasonType": "DELETED",
+    "deletedReason": "Not part of a reference proteome"
+   },
+   "uniParcId": "UPI0017A2F2CB"
+  },
+  "A0A7G9Z1B8": {
+   "entryType": "Inactive",
+   "inactiveReason": {
+    "inactiveReasonType": "DELETED",
+    "deletedReason": "Not part of a reference proteome"
+   },
+   "uniParcId": "UPI0000441622"
+  },
+  "A0A8B3S473": {
+   "entryType": "Inactive",
+   "inactiveReason": {
+    "inactiveReasonType": "DELETED",
+    "deletedReason": "Not part of a reference proteome"
+   },
+   "uniParcId": "UPI0010B5412D"
+  }
+ },
+ "catalytic_map": {
+  "A0A7W1BZL2": {
+   "448": {
+    "cand_resnum": 27,
+    "cand_aa": "D",
+    "pdb_aa": "D",
+    "identical": true
+   },
+   "450": {
+    "cand_resnum": 29,
+    "cand_aa": "I",
+    "pdb_aa": "R",
+    "identical": false
+   },
+   "488": {
+    "cand_resnum": 69,
+    "cand_aa": "K",
+    "pdb_aa": "E",
+    "identical": false
+   },
+   "492": {
+    "cand_resnum": 73,
+    "cand_aa": "D",
+    "pdb_aa": "D",
+    "identical": true
+   },
+   "562": {
+    "cand_resnum": 137,
+    "cand_aa": "D",
+    "pdb_aa": "G",
+    "identical": false
+   },
+   "569": {
+    "cand_resnum": 144,
+    "cand_aa": "R",
+    "pdb_aa": "N",
+    "identical": false
+   },
+   "573": {
+    "cand_resnum": 148,
+    "cand_aa": "R",
+    "pdb_aa": "R",
+    "identical": true
+   },
+   "608": {
+    "cand_resnum": 193,
+    "cand_aa": "K",
+    "pdb_aa": "K",
+    "identical": true
+   }
+  },
+  "A0A398DD84": {
+   "448": {
+    "cand_resnum": 28,
+    "cand_aa": "D",
+    "pdb_aa": "D",
+    "identical": true
+   },
+   "450": {
+    "cand_resnum": 30,
+    "cand_aa": "I",
+    "pdb_aa": "R",
+    "identical": false
+   },
+   "488": {
+    "cand_resnum": 70,
+    "cand_aa": "H",
+    "pdb_aa": "E",
+    "identical": false
+   },
+   "492": {
+    "cand_resnum": 74,
+    "cand_aa": "D",
+    "pdb_aa": "D",
+    "identical": true
+   },
+   "562": {
+    "cand_resnum": 134,
+    "cand_aa": "Y",
+    "pdb_aa": "G",
+    "identical": false
+   },
+   "569": {
+    "cand_resnum": 140,
+    "cand_aa": "I",
+    "pdb_aa": "N",
+    "identical": false
+   },
+   "573": {
+    "cand_resnum": 144,
+    "cand_aa": "R",
+    "pdb_aa": "R",
+    "identical": true
+   },
+   "608": {
+    "cand_resnum": 185,
+    "cand_aa": "E",
+    "pdb_aa": "K",
+    "identical": false
+   }
+  },
+  "A0A7G9Z1B8": {
+   "448": {
+    "cand_resnum": 28,
+    "cand_aa": "D",
+    "pdb_aa": "D",
+    "identical": true
+   },
+   "450": {
+    "cand_resnum": 30,
+    "cand_aa": "I",
+    "pdb_aa": "R",
+    "identical": false
+   },
+   "488": {
+    "cand_resnum": 70,
+    "cand_aa": "K",
+    "pdb_aa": "E",
+    "identical": false
+   },
+   "492": {
+    "cand_resnum": 74,
+    "cand_aa": "D",
+    "pdb_aa": "D",
+    "identical": true
+   },
+   "562": {
+    "cand_resnum": 139,
+    "cand_aa": "D",
+    "pdb_aa": "G",
+    "identical": false
+   },
+   "569": {
+    "cand_resnum": 146,
+    "cand_aa": "R",
+    "pdb_aa": "N",
+    "identical": false
+   },
+   "573": {
+    "cand_resnum": 150,
+    "cand_aa": "R",
+    "pdb_aa": "R",
+    "identical": true
+   },
+   "608": {
+    "cand_resnum": 189,
+    "cand_aa": "K",
+    "pdb_aa": "K",
+    "identical": true
+   }
+  },
+  "A0A8B3S473": {
+   "448": {
+    "cand_resnum": 25,
+    "cand_aa": "D",
+    "pdb_aa": "D",
+    "identical": true
+   },
+   "450": {
+    "cand_resnum": 27,
+    "cand_aa": "I",
+    "pdb_aa": "R",
+    "identical": false
+   },
+   "488": {
+    "cand_resnum": 67,
+    "cand_aa": "K",
+    "pdb_aa": "E",
+    "identical": false
+   },
+   "492": {
+    "cand_resnum": 71,
+    "cand_aa": "D",
+    "pdb_aa": "D",
+    "identical": true
+   },
+   "562": {
+    "cand_resnum": 135,
+    "cand_aa": "D",
+    "pdb_aa": "G",
+    "identical": false
+   },
+   "569": {
+    "cand_resnum": 142,
+    "cand_aa": "R",
+    "pdb_aa": "N",
+    "identical": false
+   },
+   "573": {
+    "cand_resnum": 146,
+    "cand_aa": "R",
+    "pdb_aa": "R",
+    "identical": true
+   },
+   "608": {
+    "cand_resnum": 185,
+    "cand_aa": "K",
+    "pdb_aa": "K",
+    "identical": true
+   }
+  }
+ },
+ "pdb_pairs_4236": {
+  "Portibacter": [
+   [
+    270,
+    "N",
+    297,
+    "N"
+   ],
+   [
+    302,
+    "S",
+    329,
+    "D"
+   ],
+   [
+    334,
+    "N",
+    361,
+    "D"
+   ],
+   [
+    366,
+    "N",
+    393,
+    "N"
+   ],
+   [
+    398,
+    "S",
+    425,
+    "N"
+   ],
+   [
+    430,
+    "N",
+    457,
+    "N"
+   ],
+   [
+    462,
+    "N",
+    489,
+    "D"
+   ],
+   [
+    494,
+    "S",
+    521,
+    "D"
+   ],
+   [
+    526,
+    "S",
+    553,
+    "N"
+   ],
+   [
+    558,
+    "N",
+    585,
+    "N"
+   ],
+   [
+    590,
+    "S",
+    617,
+    "D"
+   ]
+  ],
+  "A0A7G9Z1B8": [
+   [
+    262,
+    "N",
+    289,
+    "D"
+   ],
+   [
+    294,
+    "N",
+    321,
+    "N"
+   ],
+   [
+    326,
+    "N",
+    353,
+    "D"
+   ],
+   [
+    358,
+    "N",
+    385,
+    "D"
+   ],
+   [
+    390,
+    "T",
+    417,
+    "N"
+   ],
+   [
+    422,
+    "S",
+    449,
+    "N"
+   ],
+   [
+    454,
+    "T",
+    481,
+    "N"
+   ],
+   [
+    486,
+    "S",
+    513,
+    "N"
+   ],
+   [
+    518,
+    "T",
+    545,
+    "N"
+   ],
+   [
+    550,
+    "N",
+    577,
+    "D"
+   ],
+   [
+    582,
+    "N",
+    609,
+    "N"
+   ]
+  ],
+  "A0A398DD84": [
+   [
+    260,
+    "S",
+    287,
+    "N"
+   ],
+   [
+    292,
+    "S",
+    319,
+    "N"
+   ],
+   [
+    324,
+    "S",
+    351,
+    "N"
+   ],
+   [
+    356,
+    "G",
+    383,
+    "T"
+   ],
+   [
+    388,
+    "A",
+    415,
+    "P"
+   ],
+   [
+    420,
+    "S",
+    447,
+    "D"
+   ],
+   [
+    452,
+    "N",
+    479,
+    "D"
+   ],
+   [
+    484,
+    "N",
+    511,
+    "T"
+   ],
+   [
+    580,
+    "N",
+    607,
+    "D"
+   ]
+  ],
+  "A0A7W1BZL2": [
+   [
+    300,
+    "N",
+    327,
+    "N"
+   ],
+   [
+    332,
+    "S",
+    359,
+    "N"
+   ],
+   [
+    364,
+    "N",
+    391,
+    "N"
+   ],
+   [
+    396,
+    "S",
+    423,
+    "N"
+   ]
+  ],
+  "A0A8B3S473": [
+   [
+    258,
+    "N",
+    285,
+    "D"
+   ],
+   [
+    290,
+    "S",
+    317,
+    "N"
+   ],
+   [
+    322,
+    "N",
+    349,
+    "N"
+   ]
+  ]
+ },
+ "afdb_templates": {
+  "A0A398DD84": [
+   "4M59",
+   "4M57",
+   "4M57",
+   "4M59"
+  ],
+  "A0A7G9Z1B8": [
+   "4M59",
+   "4M57",
+   "6ZM6",
+   "4M57"
+  ],
+  "A0A7W1BZL2": [
+   "6XYW",
+   "6SGA",
+   "6SGA",
+   "6ZM6"
+  ],
+  "A0A8B3S473": [
+   "6VFK",
+   "6SGA",
+   "6XYW",
+   "6XYW"
+  ]
+ }
+}

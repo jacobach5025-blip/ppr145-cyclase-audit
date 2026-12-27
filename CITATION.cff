@@ -1,0 +1,89 @@
+# 업데이트: 2026-12-27 16:45 KST
+cff-version: 1.2.0
+message: "If you use this manuscript, dataset or code, please cite this record (v1.0.0; local build pending release / DOI pending) and the prior work it builds on (Claude Conjecture #145, Version 3, 2026-12-17; Barkan et al. 2012 PLoS Genet 10.1371/journal.pgen.1002910; Yin et al. 2013 Nature 10.1038/nature12733)."
+type: software
+title: "An independent computational audit of Claude Conjecture #145: a PPR-like × class III cyclase fusion protein — template-free 2W01 Cya2 fold similarity, PPR code pairs, and a two-job (10-model) AlphaFold 3 self-control with an 11-nt RNA"
+abstract: >-
+  Independent computational audit of Claude Conjecture #145 (PPR-like repeats x class III cyclase
+  fusion; Version 3, 2026-12-17). Phase 1 re-verifies public records: A0A7W1BZL2 10-215 (mean pLDDT
+  86.14) vs 2W01 Cya2 TM 0.759/0.776 (184 aligned columns, RMSD 2.64 A), 1WC1 0.724, 1CUL 0.718/0.704,
+  7R65 0.667, 3IGN GGDEF 0.489, 6KBD Cas10 0.499; AlphaFold DB templates are PPR-only (4M59, 4M57, 6ZM6,
+  6XYW, 6SGA, 6VFK; no cyclase template); PF00211 Guanylate_cyc HMM is silent (best 2.33 bits); 3 of 5
+  cited UniProt entries are DELETED (recovered via UniParc UPI0017A2F2CB, UPI0000441622, UPI0010B5412D);
+  catalytic six-position equivalents carry D/D, K..D, Arg at the Asn569 position and Arg573 (+Lys608) in
+  3 of 4 candidates (Cryosericum I140/H70/Y134/E185); PPR code pairs N/D/S/T 22/22 (A0A7G9Z1B8), 22/22
+  (UPI001F2585DF), 8/8 (A0A7W1BZL2), 6/6 (A0A8B3S473), 15/18 (A0A398DD84); Cryosericum PycTM-to-fusion gap
+  11 nt. Phase 2: two AlphaFold Server jobs x 5 models = 10 models (seeds 145002, 145003;
+  useStructureTemplate=true; chains A=protein, B=ATP, C=Mg1, D=Mg2, E=RNA verified from the output mmCIF
+  and token counts): A0A7G9Z1B8 (752 aa) + design RNA 5'-UCUUAAAAAUC-3' or composition-matched shuffle
+  5'-AAUAUCUAACU-3', each with ATP and 2 Mg2+. Designed RNA: ipTM 0.75-0.78, pTM 0.75-0.78, A-RNA
+  chain-pair ipTM 0.90-0.92, RNA->A PAE min 1.05-1.12 A, RNA pLDDT 79.21-82.38, pLDDT A 88.65-89.33,
+  ATP-Mg1 1.91-3.43 A, ATP-Mg2 1.57-2.42 A, RNA-ATP 30.83-33.87 A, RNA-protein min 0.56-2.07 A.
+  Shuffle RNA: ipTM 0.71-0.79 (m0 0.79), pTM 0.68-0.75, A-RNA chain-pair ipTM 0.82-0.87, RNA->A PAE min
+  1.75-2.91 A, RNA pLDDT 71.16-77.20, A-ATP ipTM 0.82-0.89 (m0 0.89), ATP-Mg1 1.95-3.01 A, ATP-Mg2
+  1.05-2.47 A, RNA-ATP 31.59-34.35 A, RNA-protein min 0.47-1.64 A. The design RNA has a small 5/5
+  interface-confidence advantage, but the shuffle docks the same PPR concave face (residues 259-615,
+  repeats 1-11), the design RNA is one repeat out of the designed code register (k=+1: 3.39-4.33 A vs
+  k=0: 5.97-7.79 A), code-residue base H-bonds are sparse (2-6 per model), and nucleobase contacts are
+  dominated by stacking at the pos1'+2 residue. The ATP/Mg site sits at the cyclase catalytic positions
+  (D28/D74 coordinate both Mg, 1.50-2.50 A) in all 10 models. AF3 alone does not establish PPR-code
+  specificity; in vitro RNA binding and cyclase activity are untested; five models per job share one
+  seed; sub-2 A RNA-protein atom contacts occur although AF3 reports has_clash = 0.0. No priority
+  claim; not peer reviewed; no wet-lab data. Local build pending release / DOI pending.
+authors:
+  - name: "Gilboda (@gilboda1), Ph.D."
+    alias: gilboda1
+    orcid: "https://orcid.org/0009-0007-7658-6561"
+version: "1.0.0"
+date-released: 2026-12-27
+license: CC-BY-4.0
+keywords:
+  - Claude Conjecture 145
+  - PPR-like repeats
+  - pentatricopeptide repeat
+  - class III cyclase
+  - 2W01 Cya2
+  - PPR code
+  - AlphaFold Server
+  - AlphaFold 3
+  - RNA recognition
+  - tm-align
+  - template circularity
+  - structural audit
+# Status: local build pending release / DOI pending (no GitHub release, no Zenodo record)
+url: "local package: publish/ppr145-cyclase-audit/"
+references:
+  - type: article
+    title: "Claude Conjectures — Conjecture #145: Pentatricopeptide-like repeats may couple RNA recognition to cyclic nucleotide signaling in some bacteria and archaea (Version 3, 2026-12-17)"
+    authors:
+      - name: "Anthropic"
+    year: 2026
+    url: "https://conjectures.claude.com/genome-gazing/145"
+  - type: article
+    title: "A combinatorial amino acid code for RNA recognition by pentatricopeptide repeat proteins"
+    authors:
+      - name: "Barkan, A."
+    journal: "PLoS Genetics"
+    volume: 8
+    start: e1002910
+    year: 2012
+    doi: "10.1371/journal.pgen.1002910"
+  - type: article
+    title: "Structural basis for the modular recognition of single-stranded RNA by PPR proteins"
+    authors:
+      - name: "Yin, P."
+    journal: "Nature"
+    volume: 504
+    start: 168
+    end: 171
+    year: 2013
+    doi: "10.1038/nature12733"
+  - type: article
+    title: "Delineation of pentatricopeptide repeat codes for target RNA prediction"
+    authors:
+      - name: "Yan, J."
+    journal: "Nucleic Acids Research"
+    volume: 47
+    start: 3728
+    end: 3738
+    year: 2019
